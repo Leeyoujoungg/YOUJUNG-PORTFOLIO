@@ -1,0 +1,41 @@
+/* ===== 제작 프로세스 : dot.css → detail.css → dot-detail.css 위에 얹어 씀 ===== */
+.pc__body .case { margin-top: clamp(36px, 4vw, 56px); font: 800 clamp(18px, 1.7vw, 22px)/1.4 var(--ko); letter-spacing: -.03em; }
+.case span { margin-right: 10px; padding: 3px 8px; background: var(--main); font: 800 13px/1 var(--en); letter-spacing: 0; }
+
+/* 협업 루프 */
+.loop { list-style: none; margin: 0; padding: 0;  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; counter-reset: s; }
+.loop li { position: relative; padding: 18px 18px 20px; border: 2px solid var(--main); border-radius: 18px; counter-increment: s; word-break: keep-all; }
+.loop li::before { content: "0" counter(s); position: absolute; right: 18px; top: 20px; font: 800 12px/1.6 var(--en); }
+.pc__body .loop { margin-top: 28px; }
+.who { font-style: normal; }
+.loop b { display: block; margin-top: 12px; font: 800 18px/1.4 var(--ko); }
+.loop span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.65; }
+.who { display: inline-block; margin-right: 4px; padding: 3px 10px; border-radius: 99px; background: var(--main); font: 700 12px/1.4 var(--ko); }
+.who--ai { background: var(--ink); color: #fff; }
+
+/* 이름 + 설명 줄 */
+.stops { margin-top: 18px; }
+.stops li { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 16px; padding: 13px 0; background: var(--dot-line); background-position: 0 100%; word-break: keep-all; }
+.stops b { font-weight: 800; }
+
+/* 과정 표 */
+.rounds { margin-top: 14px; table-layout: fixed; font-size: 14.5px; line-height: 1.6; }
+.rounds thead th { font-family: var(--ko); font-size: 13px; letter-spacing: 0; color: var(--ink); }
+.rounds thead th, .rounds tbody th, .rounds td { padding: 13px 14px 13px 0; }
+.rounds tbody th, .rounds thead th:first-child { width: 66px; }
+.rounds--eval tbody th, .rounds--eval thead th:first-child { width: 28%; }
+.mark { display: inline-block; margin-right: 8px; padding: 1px 9px; border: 1.5px solid var(--main); border-radius: 99px; font: 700 12px/1.5 var(--ko); }
+.mark--ok { border-color: var(--main); background: var(--main); }
+
+
+.dt .btn[href$="malmoi.html"] { margin-top: 30px; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; }
+.tools span { padding: 5px 12px; border: 1.5px solid var(--main); border-radius: 99px; font: 700 13px/1.3 var(--en); }
+
+@media (max-width: 1000px) { .loop { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .loop { grid-template-columns: 1fr; }
+  .stops li { grid-template-columns: 1fr; }
+  .rounds tbody th, .rounds--eval tbody th { width: auto; font-size: 16px; }
+  .rounds tbody th, .rounds td { padding: 4px 0; }
+}

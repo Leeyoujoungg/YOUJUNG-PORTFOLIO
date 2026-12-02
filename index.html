@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>YOUJUNG PORTFOLIO — 이유정</title>
-  <meta name="description" content="경험을 연결하는 개발자 이유정. 디자인과 개발을 연결해, 사용자의 경험을 더 나은 방향으로 만들어 갑니다.">
+  <meta name="description" content="경험을 연결하는 개발자 이유정. AI와 함께 만들고 직접 다듬으며, 디자인과 개발을 하나의 경험으로 연결합니다.">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-64.png?v=3" type="image/png" sizes="64x64">
   <link rel="shortcut icon" href="assets/favicon.ico?v=3">
@@ -17,270 +17,272 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="css/dakku.css?v=16">
-  <script>
-    document.documentElement.classList.add('js');
-    /* 새로 열거나 새로고침하면 항상 맨 위 첫 화면(쾅쾅)부터. 메뉴로 붙은 #주소·이전 스크롤 위치는 무시
-       단, 상세 페이지에서 "프로젝트 목록으로" 돌아온 경우만 #주소대로 그 섹션으로 바로 감 */
-    (function () {
-      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-      var fromDetail = /\/detail\/[^/]+\.html/.test(document.referrer);
-      if ((nav && nav.type === 'reload') || (location.hash && !fromDetail)) {
-        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-        if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-        document.documentElement.classList.add('is-reload');
-      }
-    })();
-  </script>
+  <link rel="stylesheet" href="css/dot.css?v=94">
+  <link rel="stylesheet" href="css/process.css?v=4">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/motion.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
 
   <header class="top">
-    <a class="top__home" href="#home" aria-label="YOJG, 맨 위로">YOJG</a>
+    <a class="top__home" href="#home" aria-label="YOJG, 맨 위로"><i aria-hidden="true"></i>YOJG</a>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">MENU</button>
     <nav class="nav" id="nav" aria-label="메인 메뉴">
-      <a href="#projects" data-link="projects">PROJECTS</a>
-      <a href="#about" data-link="about">ABOUT</a>
-      <a href="#skills" data-link="skills">SKILLS</a>
-      <a href="#contact" data-link="contact">CONTACT</a>
+      <a href="#about" data-link="about">About</a>
+      <a href="#projects" data-link="projects">Projects</a>
+      <a href="#process" data-link="process">Process</a>
+      <a href="#skills" data-link="skills">Skills</a>
+      <a href="#contact" data-link="contact">Contact</a>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
-    <!-- ===== HOME : 빈 도화지 → PORTFOLIO → 사진 우표 → 도장 쾅, 쾅 → 슬로건 ===== -->
+    <!-- ===== HOME : 점으로 찍은 포스터 ===== -->
     <section class="hero" id="home" data-section>
-      <div class="hero__stage">
-        <h1 class="hero__title"><img src="assets/dakku/portfolio-title.png" alt="PORTFOLIO" width="2172" height="724"></h1>
+      <h1 class="sr">YOJG PORTFOLIO</h1>
+      <div class="hero__word">
+        <div class="ht ht--hero" data-text="YOJG" data-cols="140" data-maxh="46" data-stretch data-flow aria-hidden="true"></div>
+      </div>
 
-        <div class="hero__center">
-          <figure class="pstamp">
-            <div class="frame frame--sq"><img class="frame__pic" src="assets/dakku/hero-photo.webp" alt="건물 앞 풀밭에 핀 주황·노랑 코스모스 사진" width="1086" height="1448"></div>
-          </figure>
-          <div class="seals" aria-hidden="true">
-            <div class="seal seal--oct"><img src="assets/dakku/stamps-young.webp" alt="" width="1500" height="750"></div>
-            <div class="seal seal--round"><img src="assets/dakku/stamps-young.webp" alt="" width="1500" height="750"></div>
-          </div>
-        </div>
+      <div class="hero__grid">
+        <div class="ht ht--field" data-field="fade" data-cols="48" data-cols-wide="74" data-avoid=".hero__grid p" data-dense data-flow data-react aria-hidden="true"></div>
+        <a class="tag" href="#projects" aria-label="2026, 프로젝트로 이동">2026</a>
+        <p class="hero__slogan">경험을 연결하는<br>개발자 <strong>이유정</strong></p>
+        <p class="hero__role">Design &amp; Interaction<br>Developer</p>
+      </div>
 
-        <div class="hero__copy">
-          <p class="hero__slogan">경험을 연결하는 개발자 <strong>이유정</strong></p>
-          <p class="hero__sub">디자인과 개발을 연결해, 사용자의 경험을 더 나은 방향으로 만들어 갑니다.</p>
-        </div>
-        <a class="hero__hint" href="#projects">scroll down <i aria-hidden="true">↓</i></a>
+      <div class="ht ht--hero2" data-text="PORTFOLIO" data-cols="168" data-stretch data-flow aria-hidden="true"></div>
+
+      <div class="hero__foot">
+        <a class="badge" href="#about" aria-label="소개로 이동">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+            <defs><path id="badgeRing" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+            <text><textPath href="#badgeRing">SCROLL DOWN · YOUJUNG · PORTFOLIO · </textPath></text>
+          </svg>
+          <i aria-hidden="true">↓</i>
+        </a>
       </div>
     </section>
 
-    <!-- ===== PROJECTS : 우표 다섯 장 (누르면 상세 페이지) ===== -->
-    <section class="pj" id="projects" data-section>
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__no">01</span>
-          <h2 class="sec-head__title">PROJECTS</h2>
-          <p class="memo">5 stamps, 5 stories</p>
-        </header>
+    <!-- ===== ABOUT ===== -->
+    <section class="sec" id="about" data-section>
+      <header class="sh">
+        <h2 class="sh__title">ABOUT</h2>
+        <span class="sh__no">01</span>
+      </header>
 
-        <div class="pj__board">
-          <article class="pcard reveal" id="pj-malmoi" style="--r:-2.4deg">
-            <div class="pcard__stamp">
-              <div class="frame frame--wide"><img class="frame__pic" src="assets/p-malmoi.webp" alt="" loading="lazy"></div>
-              <span class="stamp__val">01</span>
-              <span class="tape tape--l" aria-hidden="true"></span>
-            </div>
-            <div class="pcard__info">
-              <p class="pcard__meta"><span>01</span>INTERACTIVE GAME<i aria-hidden="true">↗</i></p>
-              <h3><a class="pcard__link" href="detail/malmoi.html">말모이</a> <em>8인 프로젝트 · 메인</em></h3>
-              <p>잊고 있던 감정 단어를 찾는 인터랙티브 체험형 리듬게임</p>
-              <small>프로그래밍 · 2026.09 ~ 진행 중</small>
-            </div>
-          </article>
+      <div class="abt">
+      <figure class="abt__photo reveal"><img src="assets/profile.webp" alt="이유정 프로필 사진" width="600" height="750" loading="lazy"></figure>
 
-          <article class="pcard reveal" id="pj-div" style="--r:1.8deg">
-            <div class="pcard__stamp">
-              <div class="frame frame--wide"><img class="frame__pic" src="assets/p-div.webp" alt="" loading="lazy"></div>
-              <span class="stamp__val">02</span>
-              <span class="postmark" aria-hidden="true"><b>2026</b><i>MAR</i></span>
-            </div>
-            <div class="pcard__info">
-              <p class="pcard__meta"><span>02</span>WEB / UI DESIGN<i aria-hidden="true">↗</i></p>
-              <h3><a class="pcard__link" href="detail/div.html">DIV</a> <em>3인 프로젝트</em></h3>
-              <p>기부 이후 경험을 연결하는 기부 서비스 소개 웹사이트</p>
-              <small>웹 디자인 · 프로그래밍 · 2026.03 ~ 06</small>
-            </div>
-          </article>
-
-          <article class="pcard reveal" id="pj-islife" style="--r:-1.2deg">
-            <div class="pcard__stamp">
-              <div class="frame frame--wide"><img class="frame__pic" src="assets/p-islife.webp" alt="" loading="lazy"></div>
-              <span class="stamp__val">03</span>
-              <span class="tape tape--r" aria-hidden="true"></span>
-            </div>
-            <div class="pcard__info">
-              <p class="pcard__meta"><span>03</span>SERIOUS GAME<i aria-hidden="true">↗</i></p>
-              <h3><a class="pcard__link" href="detail/islife.html">Is Life</a> <em>1인 프로젝트</em></h3>
-              <p>경제적 불안정 삶을 체험하는 시리어스 게임</p>
-              <small>2026.05 ~ 06</small>
-            </div>
-          </article>
-
-          <article class="pcard reveal" id="pj-dojagi" style="--r:2.2deg">
-            <div class="pcard__stamp">
-              <div class="frame frame--wide"><img class="frame__pic" src="assets/p-dojagi.webp" alt="" loading="lazy"></div>
-              <span class="stamp__val">04</span>
-              <span class="postmark postmark--mustard" aria-hidden="true"><b>2026</b><i>MAY</i></span>
-            </div>
-            <div class="pcard__info">
-              <p class="pcard__meta"><span>04</span>WEB / EDITORIAL<i aria-hidden="true">↗</i></p>
-              <h3><a class="pcard__link" href="detail/dojagi.html">도자기</a> <em>1인 프로젝트</em></h3>
-              <p>한국 전통 도자기를 소개하는 웹사이트</p>
-              <small>2026.05 ~ 06</small>
-            </div>
-          </article>
-
-          <article class="pcard reveal" id="pj-thailand" style="--r:-1.8deg">
-            <div class="pcard__stamp">
-              <div class="frame frame--wide"><img class="frame__pic" src="assets/p-thailand.webp" alt="" loading="lazy"></div>
-              <span class="stamp__val">05</span>
-              <span class="tape tape--l tape--red" aria-hidden="true"></span>
-            </div>
-            <div class="pcard__info">
-              <p class="pcard__meta"><span>05</span>GRAPHIC / WEB DESIGN<i aria-hidden="true">↗</i></p>
-              <h3><a class="pcard__link" href="detail/thailand.html">Thailand</a> <em>1인 프로젝트</em></h3>
-              <p>태국 음식 문화를 소개하는 웹페이지 디자인</p>
-              <small>웹 디자인 · 2024.09 ~ 12</small>
-            </div>
-          </article>
+      <div class="abt__text reveal">
+        <h3 class="abt__name"><span class="sr">Lee Youjung </span><span class="ht abt__lee" data-text="LEE" data-cols="29" data-dense aria-hidden="true"></span><span class="abt__ko">(이유정)</span><span class="ht" data-text="YOUJUNG" data-cols="78" data-dense aria-hidden="true"></span></h3>
+        <p class="abt__slogan">AI와 함께 만들고 직접 다듬으며,<br>디자인과 개발을 하나의 경험으로 연결합니다.</p>
+        <div class="pills">
+          <a class="pill" href="assets/resume.pdf?v=20261112" download="이유정_이력서.pdf">이력서 PDF ↓</a>
+          <a class="pill" href="https://github.com/Leeyoujoungg" target="_blank" rel="noopener">GITHUB ↗</a>
         </div>
+      </div>
+        <dl class="info reveal">
+          <div><dt>PROFILE</dt><dd>2005.05.03<br><a href="mailto:youkh0503@gmail.com">youkh0503@gmail.com</a></dd></div>
+          <div><dt>EDUCATION</dt><dd>계원예술대학교 디지털미디어디자인과 <small>2027.02 졸업 예정</small><br>태릉고등학교 <small>2024.02 졸업</small></dd></div>
+          <div><dt>ACTIVITY</dt><dd>전공 연합 PT · 3D디자인 우수작 선정 및 발표<br>졸업준비위원회 · 하드웨어팀<br>프로그래밍 세부전공 과부대표</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- ===== ABOUT : 사진과 메모를 붙인 다이어리 ===== -->
-    <section class="abt" id="about" data-section>
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__no">02</span>
-          <h2 class="sec-head__title">ABOUT</h2>
-          <p class="memo">my diary</p>
-        </header>
+    <!-- ===== PROJECTS ===== -->
+    <section class="sec" id="projects" data-section>
+      <header class="sh">
+        <h2 class="sh__title">PROJECTS</h2>
+        <span class="sh__no">02</span>
+      </header>
 
-        <div class="diary reveal">
-          <!-- 왼쪽 장 : 사진 + 기본 정보 -->
-          <div class="diary__page diary__page--l">
-            <figure class="diary__photo">
-              <img src="assets/profile.webp" alt="이유정 프로필 사진" width="600" height="750" loading="lazy">
-              <span class="tape tape--photo" aria-hidden="true"></span>
-            </figure>
-            <dl class="diary__info">
-              <div><dt>BIRTHDAY</dt><dd>2005.05.03</dd></div>
-              <div><dt>E-MAIL</dt><dd><a href="mailto:youkh0503@gmail.com">youkh0503@gmail.com</a></dd></div>
-              <div><dt>EDUCATION</dt><dd>계원예술대학교 디지털미디어디자인과 <small>2027.02 졸업 예정</small><br>태릉고등학교 <small>2024.02 졸업</small></dd></div>
-              <div><dt>ACTIVITY</dt><dd>전공 연합 PT · 3D디자인 우수작 선정 및 발표<br>졸업준비위원회 · 하드웨어팀<br>학반 부과대</dd></div>
-            </dl>
+      <div class="pj">
+        <article class="card reveal" id="pj-malmoi">
+          <div class="card__media">
+            <img src="assets/p-malmoi.webp" alt="" width="1920" height="900" loading="lazy">
           </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">01</span>INTERACTIVE GAME</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail-dot/malmoi.html">말모이</a> <em>8인 프로젝트 · 메인</em></h3>
+            <p class="card__desc">잊고 있던 감정 단어를 찾는 인터랙티브 체험형 리듬게임</p>
+            <small>프로그래밍 · 2026.09 ~ 11</small>
+          </div>
+        </article>
 
-          <!-- 오른쪽 장 : 소개 글 + 메모 -->
-          <div class="diary__page diary__page--r">
-            <p class="diary__eyebrow">DESIGN &amp; INTERACTION DEVELOPER</p>
-            <h3 class="diary__name">이유정</h3>
-            <p class="diary__slogan">디자인과 개발을 연결하는<br>개발자 <strong>이유정</strong> 입니다</p>
-            <p class="diary__lead">디자인의 의도를 이해하고, 사용자의 행동과 경험까지 고려한 인터랙션을 구현합니다.</p>
-            <div class="pills">
-              <a class="pill" href="assets/resume.pdf?v=20261112" download="이유정_이력서.pdf">이력서 PDF ↓</a>
-              <a class="pill" href="https://github.com/Leeyoujoungg" target="_blank" rel="noopener">GITHUB ↗</a>
-            </div>
-            <div class="notes">
-              <p class="notes__title">WHAT I DO</p>
-              <ol>
-                <li class="note" style="--r:-2deg"><span>01</span><b>DESIGN</b><p>디자인의 의도를 화면과 흐름으로 구체화</p></li>
-                <li class="note note--y" style="--r:1.5deg"><span>02</span><b>BUILD</b><p>디자인을 실제 인터랙션으로 구현</p></li>
-                <li class="note" style="--r:-1deg"><span>03</span><b>CONNECT</b><p>디자인과 개발을 사용자의 경험으로 연결</p></li>
-              </ol>
-            </div>
+        <article class="card reveal" id="pj-div">
+          <div class="card__media">
+            <img src="assets/p-div.webp" alt="" width="1903" height="945" loading="lazy">
           </div>
-        </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">02</span>WEB / UI DESIGN</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail-dot/div.html">DIV</a> <em>3인 프로젝트</em></h3>
+            <p class="card__desc">기부 이후 경험을 연결하는 기부 서비스 소개 웹사이트</p>
+            <small>웹 디자인 · 프로그래밍 · 2026.03 ~ 06</small>
+          </div>
+        </article>
+
+        <article class="card reveal" id="pj-islife">
+          <div class="card__media">
+            <img src="assets/p-islife.webp" alt="" width="1919" height="944" loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">03</span>SERIOUS GAME</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail-dot/islife.html">Is Life</a> <em>1인 프로젝트</em></h3>
+            <p class="card__desc">경제적 불안정 삶을 체험하는 시리어스 게임</p>
+            <small>2026.05 ~ 06</small>
+          </div>
+        </article>
+
+        <article class="card reveal" id="pj-dojagi">
+          <div class="card__media">
+            <img src="assets/p-dojagi.webp" alt="" width="1904" height="945" loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">04</span>WEB / EDITORIAL</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail-dot/dojagi.html">도자기</a> <em>1인 프로젝트</em></h3>
+            <p class="card__desc">한국 전통 도자기를 소개하는 웹사이트</p>
+            <small>2026.05 ~ 06</small>
+          </div>
+        </article>
+
+        <article class="card reveal" id="pj-thailand">
+          <div class="card__media">
+            <img src="assets/p-thailand.webp" alt="" width="1919" height="1027" loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">05</span>GRAPHIC / WEB DESIGN</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail-dot/thailand.html">Thailand</a> <em>1인 프로젝트</em></h3>
+            <p class="card__desc">태국 음식 문화를 소개하는 웹페이지 디자인</p>
+            <small>웹 디자인 · 2024.09 ~ 12</small>
+          </div>
+        </article>
+
+        <!-- 여섯 번째 프로젝트 자리 : 내용이 정해지면 다른 카드처럼 채우기 -->
+        <article class="card card--empty reveal" id="pj-06">
+          <div class="card__media">
+            <div class="ht ht--field" data-field="fade" data-cols="34" data-dense data-react aria-hidden="true"></div>
+          </div>
+          <div class="card__body">
+            <p class="card__meta"><span><span class="card__no">06</span></span></p>
+            <h3>준비 중</h3>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ===== SKILLS : 스티커와 도장 모음 ===== -->
-    <section class="skl" id="skills" data-section>
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__no">03</span>
-          <h2 class="sec-head__title">SKILLS</h2>
-          <p class="memo">stamp → project</p>
-        </header>
+    <!-- ===== PROCESS : 자세한 기록은 process.html ===== -->
+    <section class="sec" id="process" data-section>
+      <header class="sh">
+        <h2 class="sh__title">PROCESS</h2>
+        <span class="sh__no">03</span>
+      </header>
 
-        <div class="skl__group reveal">
-          <h3><b>DEVELOPMENT</b><small>01 — 05</small></h3>
-          <ul>
-            <li class="sticker" data-level="90" style="--r:-1.6deg"><span class="skl__no">01</span><b>HTML</b><p>웹 문서 구조 설계</p><span class="skl__used"><a href="#pj-div" data-goto="pj-div">DIV</a><a href="#pj-islife" data-goto="pj-islife">Is Life</a><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-            <li class="sticker" data-level="85" style="--r:1.2deg"><span class="skl__no">02</span><b>CSS</b><p>레이아웃 및 스타일 구현</p><span class="skl__used"><a href="#pj-div" data-goto="pj-div">DIV</a><a href="#pj-islife" data-goto="pj-islife">Is Life</a><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-            <li class="sticker" data-level="70" style="--r:-.8deg"><span class="skl__no">03</span><b>JavaScript</b><p>동적 기능과 인터랙션 구현</p><span class="skl__used"><a href="#pj-div" data-goto="pj-div">DIV</a><a href="#pj-islife" data-goto="pj-islife">Is Life</a><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-            <li class="sticker" data-level="65" style="--r:1.8deg"><span class="skl__no">04</span><b>React</b><p>컴포넌트 기반 UI 개발</p><span class="skl__used"><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-            <li class="sticker" data-level="60" style="--r:-1.4deg"><span class="skl__no">05</span><b>Unity (C#)</b><p>게임 로직 및 인터랙션 구현</p><span class="skl__used"><a href="#pj-malmoi" data-goto="pj-malmoi">말모이</a></span></li>
-          </ul>
+      <p class="prc__lead reveal">기준은 제가 정하고, 만드는 일은 AI와 나누고,<br>마지막은 직접 실행해 보고 고칩니다.</p>
+
+      <div class="prc reveal">
+        <h3 class="skl__head"><b>HUMAN–AI LOOP</b><small>01 — 06</small></h3>
+        <ol class="loop">
+          <li><em class="who">사람</em><b>기준 세우기</b><span>무엇이 되면 완성인지 먼저 정합니다.</span></li>
+          <li><em class="who">사람</em><b>범위 지시</b><span>바꿀 것과 건드리지 말 것을 나눠 지시합니다.</span></li>
+          <li><em class="who who--ai">AI</em><b>제작</b><span>기존 코드를 읽고 수정하고, 바꾼 곳을 보고합니다.</span></li>
+          <li><em class="who">사람</em><b>직접 실행</b><span>Unity와 브라우저, 실제 스크린 앞에서 해 봅니다.</span></li>
+          <li><em class="who">사람</em><b>판단과 보정</b><span>남길지 버릴지 정하고, 값과 배치를 고칩니다.</span></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>같은 실수가 없도록 문서에 남기고 1번으로 돌아갑니다.</span></li>
+        </ol>
+      </div>
+
+      <div class="prc reveal">
+        <h3 class="skl__head"><b>CASE : 말모이</b><small>01 — 03</small></h3>
+        <div class="flows">
+          <div class="flow">
+            <h4>손 입력</h4>
+            <ol>
+              <li>손을 올려 두면 선택, 3초 대기</li>
+              <li>기다리면 몰입이 떨어져 게임은 주먹으로 분리</li>
+              <li>캐릭터에 손만 올려도 선택되어 주먹으로 변경</li>
+              <li>게임 밖 버튼도 모두 주먹으로 통일</li>
+            </ol>
+          </div>
+          <div class="flow">
+            <h4>인식 장비</h4>
+            <ol>
+              <li>웹캠 화면을 넓히면 느려짐</li>
+              <li>어두운 곳에서 적외선 카메라도 손을 거의 못 찾음</li>
+              <li>비교할 수 있게 키넥트 연결 제작</li>
+              <li>실제 스크린 앞에서 비교해 키넥트 채택</li>
+            </ol>
+          </div>
+          <div class="flow">
+            <h4>락 게임</h4>
+            <ol>
+              <li>박수가 잘 인식되지 않아 주먹으로 변경</li>
+              <li>AI가 오답이 안 나오는 원인을 못 찾음</li>
+              <li>정답 모이와 오답 모이를 나누자고 제안</li>
+              <li>단어 사이 여백을 2초 안으로 제한</li>
+            </ol>
+          </div>
         </div>
-        <div class="skl__group reveal">
-          <h3><b>DESIGN TOOLS</b><small>01 — 03</small></h3>
-          <ul>
-            <li class="sticker" data-level="85" style="--r:1.4deg"><span class="skl__no">01</span><b>Figma</b><p>UI 설계, 프로토타이핑, 컴포넌트 구성</p><span class="skl__used"><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a><a href="#pj-thailand" data-goto="pj-thailand">Thailand</a></span></li>
-            <li class="sticker" data-level="75" style="--r:-1.8deg"><span class="skl__no">02</span><b>Illustrator</b><p>그래픽 요소 제작</p><span class="skl__used"><a href="#pj-thailand" data-goto="pj-thailand">Thailand</a><a href="#pj-div" data-goto="pj-div">DIV</a><a href="#pj-islife" data-goto="pj-islife">Is Life</a><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-            <li class="sticker" data-level="70" style="--r:1deg"><span class="skl__no">03</span><b>Photoshop</b><p>이미지 보정·합성</p><span class="skl__used"><a href="#pj-thailand" data-goto="pj-thailand">Thailand</a><a href="#pj-dojagi" data-goto="pj-dojagi">도자기</a></span></li>
-          </ul>
-        </div>
+        <a class="btn prc__more" href="process.html">제작 프로세스 전체 보기 →</a>
       </div>
     </section>
 
-    <!-- ===== CONTACT : 엽서 보내기 ===== -->
-    <section class="cts" id="contact" data-section>
-      <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-head__no">04</span>
-          <h2 class="sec-head__title">CONTACT</h2>
-          <p class="memo">send me a postcard</p>
-        </header>
+    <!-- ===== SKILLS : 다루는 정도만 간단히 ===== -->
+    <section class="sec" id="skills" data-section>
+      <header class="sh">
+        <h2 class="sh__title">SKILLS</h2>
+        <span class="sh__no">04</span>
+      </header>
 
-        <div class="postcard reveal">
-          <p class="postcard__label" aria-hidden="true">POST CARD</p>
+      <ul class="lite reveal">
+        <li class="skill" data-level="90"><b>HTML</b></li>
+        <li class="skill" data-level="85"><b>CSS</b></li>
+        <li class="skill" data-level="70"><b>JavaScript</b></li>
+        <li class="skill" data-level="65"><b>React</b></li>
+        <li class="skill" data-level="60"><b>Unity (C#)</b></li>
+        <li class="skill" data-level="85"><b>Figma</b></li>
+        <li class="skill" data-level="75"><b>Illustrator</b></li>
+        <li class="skill" data-level="70"><b>Photoshop</b></li>
+      </ul>
+    </section>
 
-          <!-- 왼쪽 : 쓰는 칸 -->
-          <div class="postcard__msg">
-            <p class="cts__big">LET'S MAKE<br>SOMETHING.</p>
-            <p class="cts__lead">새로운 아이디어를 함께 구체적인 경험으로 만들어가고 싶습니다.</p>
-            <form class="form" id="mailForm" novalidate>
-              <label>이름<input type="text" name="name" autocomplete="name" required></label>
-              <label>회신 받을 이메일<input type="email" name="email" autocomplete="email" required></label>
-              <label>내용<textarea name="msg" rows="3" required></textarea></label>
-              <button class="btn" type="submit">메일 작성하기 →</button>
-              <p class="form__note" id="formNote" role="status"></p>
-            </form>
-          </div>
+    <!-- ===== CONTACT ===== -->
+    <section class="sec sec--contact" id="contact" data-section>
+      <header class="sh">
+        <h2 class="sh__title">CONTACT</h2>
+        <span class="sh__no">05</span>
+      </header>
 
-          <!-- 오른쪽 : 우표 자리 + 받는 곳 -->
-          <div class="postcard__addr">
-            <div class="postcard__stampbox" aria-hidden="true">
-              <div class="frame frame--empty"></div>
-              <div class="seal seal--round seal--post"><img src="assets/dakku/stamps-young.webp" alt="" width="1500" height="750" loading="lazy"></div>
-            </div>
-            <p class="postcard__to">To.</p>
-            <ul class="cts__links">
-              <li><a href="mailto:youkh0503@gmail.com"><span>EMAIL</span><b>youkh0503@gmail.com</b><i aria-hidden="true">↗</i></a></li>
-              <li><a href="https://github.com/Leeyoujoungg" target="_blank" rel="noopener"><span>GITHUB</span><b>github.com/Leeyoujoungg</b><i aria-hidden="true">↗</i></a></li>
-              <li><a href="assets/resume.pdf?v=20261112" download="이유정_이력서.pdf"><span>RESUME</span><b>이력서 다운로드</b><i aria-hidden="true">↓</i></a></li>
-            </ul>
-          </div>
+      <div class="postcard reveal">
+        <div class="postcard__msg">
+          <p class="cts__big"><span class="sr">LET'S TALK.</span><span class="ht" data-text="LET'S" data-cols="43" data-cols-wide="66" data-stretch data-dense aria-hidden="true"></span><span class="ht" data-text="TALK." data-cols="43" data-cols-wide="66" data-stretch data-dense aria-hidden="true"></span></p>
+          <p class="cts__lead">새로운 아이디어를 함께 구체적인 경험으로 만들어가고 싶습니다.</p>
         </div>
-
-        <footer class="foot">
-          <span>© 2026 YOUJUNG · 이유정</span>
-          <button class="foot__badge" type="button" id="w3cOpen" aria-haspopup="dialog" aria-controls="w3cDialog"><i aria-hidden="true">✓</i>W3C 웹 표준 검증</button>
-          <a href="https://github.com/Leeyoujoungg" target="_blank" rel="noopener">GITHUB ↗</a>
-          <a href="#home">TOP ↑</a>
-        </footer>
+        <ul class="cts__links">
+          <li><a href="mailto:youkh0503@gmail.com"><span>EMAIL</span><b>youkh0503@gmail.com</b><i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://github.com/Leeyoujoungg" target="_blank" rel="noopener"><span>GITHUB</span><b>github.com/Leeyoujoungg</b><i aria-hidden="true">↗</i></a></li>
+          <li><a href="assets/resume.pdf?v=20261112" download="이유정_이력서.pdf"><span>RESUME</span><b>이력서 다운로드</b><i aria-hidden="true">↓</i></a></li>
+        </ul>
+        <form class="form" id="mailForm" novalidate>
+            <label>이름<input type="text" name="name" autocomplete="name" required></label>
+            <label>회신 받을 이메일<input type="email" name="email" autocomplete="email" required></label>
+            <label>내용<textarea name="msg" rows="3" required></textarea></label>
+            <button class="btn" type="submit">메일 작성하기 →</button>
+          </form>
       </div>
     </section>
+
+    <!-- 점 물결 : 여백 없이 화면 전체 폭 -->
+    <div class="ht ht--field ht--foot" data-field="wave" data-cols="112" data-react aria-hidden="true"></div>
+
+    <footer class="foot">
+        <span>© 2026 YOUJUNG · 이유정</span>
+        <button class="foot__badge" type="button" id="w3cOpen" aria-haspopup="dialog" aria-controls="w3cDialog"><i aria-hidden="true">✓</i>W3C 웹 표준 검증</button>
+        <a href="#home">TOP ↑</a>
+      </footer>
   </main>
 
   <!-- W3C 웹 표준 검증 결과 (푸터 배지를 누르면 열림) -->
@@ -325,7 +327,9 @@
     </p>
   </dialog>
 
-  <script src="js/dakku.js?v=6"></script>
-  <script src="js/w3c.js?v=20261125b"></script>
+  <script src="js/halftone.js?v=20"></script>
+  <script src="js/motion.js?v=1"></script>
+  <script src="js/dot.js?v=10"></script>
+  <script src="js/w3c.js?v=20261202"></script>
 </body>
 </html>

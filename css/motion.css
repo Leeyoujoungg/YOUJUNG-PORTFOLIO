@@ -1,0 +1,57 @@
+/* ===== 움직임 : 배치·크기는 그대로 두고 움직임만 (마지막에 불러옴) =====
+   .mo 는 motion.js가 붙임. 움직임 줄이기 설정이면 붙지 않음 */
+
+/* ----- 첫 화면 : 십자는 돌고, 가는 선 위로 점이 오감 ----- */
+@media (min-width: 861px) {
+  .mo .hero__grid::before { animation: cross 5s cubic-bezier(.7, 0, .2, 1) infinite; }
+  .mo .hero__grid::after { height: 11px; background: radial-gradient(circle, var(--main) 4.5px, transparent 5px) 0 50% / 11px 11px no-repeat, linear-gradient(var(--ink), var(--ink)) 50% 50% / 100% 1px no-repeat; animation: bead 4s ease-in-out infinite alternate; }
+}
+@keyframes cross { 0%, 60% { transform: rotate(0); } 100% { transform: rotate(180deg); } }
+@keyframes bead { to { background-position: 100% 50%, 50% 50%; } }
+
+/* ----- 상단 점선 = 읽은 만큼 진해짐 ----- */
+.scrolled .top::before, .top--detail::before { content: ""; position: absolute; left: var(--pad); right: var(--pad); bottom: 0; height: 9px; background: var(--dot-line); clip-path: inset(0 calc(100% - var(--p, 0) * 100%) 0 0); pointer-events: none; }
+
+/* ----- 섹션 제목 : 아래에서 올라오고 번호가 톡 ----- */
+.mo .sh__title { clip-path: inset(-.2em -.2em 115% -.2em); transform: translateY(.6em); transition: clip-path .9s cubic-bezier(.2, .7, .2, 1), transform .9s cubic-bezier(.2, .7, .2, 1); }
+.mo .sh__no { transform: scale(0); transition: transform .5s .5s cubic-bezier(.3, 1.6, .5, 1); }
+.mo .sh.in .sh__title { clip-path: inset(-.2em); transform: none; }
+.mo .sh.in .sh__no { transform: none; }
+
+/* ----- 프로젝트 카드 : 상자에서 점선이 뻗어 나오고, 올리면 흐름 ----- */
+.mo .card__meta::before { clip-path: inset(0 100% 0 0); transition: clip-path 1.1s calc(var(--d, 0s) + .35s) cubic-bezier(.2, .7, .2, 1); }
+.mo .card.in .card__meta::before { clip-path: inset(0); }
+.mo .card:hover .card__meta::before { animation: run .5s linear infinite; }
+.mo .cts__links a:hover { animation: run-b .5s linear infinite; }
+@keyframes run { from { background-position: 0 calc(100% + 2.5px); } to { background-position: 9px calc(100% + 2.5px); } }
+@keyframes run-b { from { background-position: 0 100%; } to { background-position: 9px 100%; } }
+
+/* ----- 버튼 : 커서가 들어온 자리에서 점이 커지며 채움 ----- */
+.pill, .btn:not(.btn--fill) { position: relative; overflow: hidden; isolation: isolate; }
+.form .btn:not(.btn--fill) { position: absolute; }
+@media (max-width: 1000px) { .form .btn:not(.btn--fill) { position: relative; } }
+.mo .pill::before, .mo .btn:not(.btn--fill)::before { content: ""; position: absolute; z-index: -1; left: var(--x, 50%); top: var(--y, 50%); width: 20px; height: 20px; margin: -10px; border-radius: 50%; background: var(--main); transform: scale(0); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) {
+  .mo .pill:hover:not(:focus-visible), .mo .btn:not(.btn--fill):hover:not(:focus-visible) { background: transparent; }
+  .mo .pill:hover::before, .mo .btn:not(.btn--fill):hover::before { transform: scale(60); }
+}
+
+/* ----- PROCESS : 협업 루프가 01→06으로 돌고, 과정 점선이 이어짐 ----- */
+.loop li { transition: background .5s, transform .5s cubic-bezier(.2, .7, .2, 1); }
+.mo .loop li.on { background: rgba(168, 217, 0, .2); transform: translateY(-4px); }
+.mo .flow li { opacity: 0; transform: translateX(-10px); transition: opacity .5s, transform .5s; transition-delay: calc(var(--i) * .22s + .2s); }
+.mo .flow li::before { transform: scale(0); transition: transform .4s cubic-bezier(.3, 1.6, .5, 1); transition-delay: calc(var(--i) * .22s + .2s); }
+.mo .flow li::after { clip-path: inset(0 0 100% 0); transition: clip-path .4s linear; transition-delay: calc(var(--i) * .22s + .4s); }
+.mo .in .flow li { opacity: 1; transform: none; }
+.mo .in .flow li::before { transform: none; }
+.mo .in .flow li::after { clip-path: inset(0); }
+
+/* ----- SKILLS : 올리면 점이 차례로 튐 ----- */
+.mo .skill:hover .meter__dots i { animation: hop .5s calc(var(--i) * 45ms) ease; }
+@keyframes hop { 40% { transform: translateY(-7px); } }
+
+/* ----- 상세 : 내용이 스크롤을 따라 올라옴 ----- */
+.mo .mv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }
+.mo .mv.in { opacity: 1; transform: none; }
+.mo .pc__head b { opacity: 0; transform: scale(.4); transform-origin: 0 50%; transition: opacity .3s, transform .6s cubic-bezier(.3, 1.6, .5, 1); }
+.mo .pc__head.in b { opacity: 1; transform: none; }

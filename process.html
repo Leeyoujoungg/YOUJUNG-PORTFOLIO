@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>제작 프로세스 — YOUJUNG PORTFOLIO</title>
+  <meta name="description" content="기준을 세우고, AI와 만들고, 직접 실행해 고치는 이유정의 AI 협업 제작 프로세스. 대표 프로젝트 말모이의 실제 작업 기록으로 설명합니다.">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-64.png?v=3" type="image/png" sizes="64x64">
+  <link rel="shortcut icon" href="assets/favicon.ico?v=3">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/dot.css?v=94">
+  <link rel="stylesheet" href="css/detail.css?v=1">
+  <link rel="stylesheet" href="css/process.css?v=4">
+  <link rel="stylesheet" href="css/motion.css?v=2">
+</head>
+<body class="scrolled detail">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="top top--detail">
+    <a class="top__home" href="index.html" aria-label="YOJG, 메인으로 이동"><i aria-hidden="true"></i>YOJG</a>
+    <nav class="nav" aria-label="메인 메뉴">
+      <a href="index.html#process">← HOME</a>
+    </nav>
+  </header>
+
+  <main class="dt" id="main" tabindex="-1">
+    <header class="dt__hero">
+      <p class="dt__meta">HOW I WORK · AI 협업 제작 프로세스</p>
+      <h1 style="--n:4.4"><span class="sr">PROCESS</span><span class="ht" data-text="PROCESS" data-cols="120" data-dense aria-hidden="true"></span></h1>
+      <p class="dt__lead">기준은 제가 정하고, 만드는 일은 AI와 나누고, 마지막은 직접 실행해 보고 고칩니다.</p>
+    </header>
+
+    <section class="dt__sec pc__step" id="loop">
+      <div class="pc__head"><b>01</b></div>
+      <div class="pc__body">
+        <h2 class="pc__title">HUMAN–AI LOOP</h2>
+        <p>AI에게 한 번에 맡기지 않고, 사람이 판단하는 지점을 사이사이에 넣어 반복합니다. 마지막에 남긴 규칙이 다음 작업의 출발점이 됩니다.</p>
+        <ol class="loop">
+          <li><em class="who">사람</em><b>기준 세우기</b><span>무엇이 되면 완성인지 먼저 정합니다.</span></li>
+          <li><em class="who">사람</em><b>범위 지시</b><span>바꿀 것과 건드리지 말 것을 나눠 지시합니다.</span></li>
+          <li><em class="who who--ai">AI</em><b>제작</b><span>기존 코드를 읽고 수정하고, 바꾼 곳을 보고합니다.</span></li>
+          <li><em class="who">사람</em><b>직접 실행</b><span>Unity와 브라우저, 실제 스크린 앞에서 해 봅니다.</span></li>
+          <li><em class="who">사람</em><b>판단과 보정</b><span>남길지 버릴지 정하고, 값과 배치를 고칩니다.</span></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>같은 실수가 없도록 문서에 남기고 1번으로 돌아갑니다.</span></li>
+        </ol>
+
+        <h3 class="case">AI가 멈추고 저에게 묻는 지점</h3>
+        <ul class="stops">
+          <li><b>요청 밖의 변경</b><span>시키지 않은 기능 추가나 삭제는 먼저 허락을 받습니다.</span></li>
+          <li><b>손으로 배치한 화면</b><span>Unity에서 직접 놓은 위치와 크기는 다시 만들거나 옮기지 않습니다.</span></li>
+          <li><b>팀 저장소</b><span>완성됐다고 말하기 전에는 커밋과 푸시를 하지 않습니다.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="dt__sec">
+      <section class="pc__step" id="malmoi">
+        <div class="pc__head"><b>02</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CASE : 말모이</h2>
+          <p>대표 프로젝트 말모이(Unity · 8인)에서 이 과정을 실제로 반복한 기록입니다. 팀 작업 중 제가 Claude Code와 함께 진행한 부분만 적었습니다.</p>
+
+          <h3 class="case"><span>CASE 1</span>손 입력 : 올려 두기에서 주먹 쥐기로</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">손 입력 방식을 바꾼 과정</caption>
+            <thead><tr><th scope="col">날짜</th><th scope="col">직접 해 보고 알게 된 것</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">9.27</th><td data-label="직접 해 보고 알게 된 것">손을 뗐다 붙이는 동작은 번거로움</td><td data-label="AI에게 지시">버튼에 손을 올려 두면 선택, 대기 시간 3초</td><td data-label="결과">올려 두기 입력 제작</td></tr>
+              <tr><th scope="row">10.4</th><td data-label="직접 해 보고 알게 된 것">가만히 기다리면 지루하고 몰입이 떨어짐</td><td data-label="AI에게 지시">메뉴는 올려 두기 1.3초, 게임은 주먹으로 분리</td><td data-label="결과">이후 메뉴 대기 시간을 0.8초로 줄임</td></tr>
+              <tr><th scope="row">10.10</th><td data-label="직접 해 보고 알게 된 것">캐릭터 위에 손을 올리면 바로 선택이 진행됨</td><td data-label="AI에게 지시">고르기는 주먹, 옆으로 넘기기는 그대로</td><td data-label="결과">보는 손과 고르는 손을 구분</td></tr>
+              <tr><th scope="row">10.19</th><td data-label="직접 해 보고 알게 된 것">조작을 하나로 맞추기로 판단</td><td data-label="AI에게 지시">게임 밖의 버튼도 모두 주먹으로 통일</td><td data-label="결과">손을 폈다 쥐는 순간만 입력</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="case"><span>CASE 2</span>인식 장비 : 어두운 전시장에서 되는가</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">손 인식 장비를 정한 과정</caption>
+            <thead><tr><th scope="col">날짜</th><th scope="col">직접 해 보고 알게 된 것</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">10.1</th><td data-label="직접 해 보고 알게 된 것">웹캠 화면을 넓히면 느려지고, 줄이면 움직일 공간이 부족함</td><td data-label="AI에게 지시">외부 웹캠 사용, 인식 영역은 줄이지 말 것</td><td data-label="결과">조건 안에서 다른 방법 탐색</td></tr>
+              <tr><th scope="row">10.2</th><td data-label="직접 해 보고 알게 된 것">어두운 곳에서 적외선 카메라도 손을 거의 못 찾음</td><td data-label="AI에게 지시">어두운 곳에서 인식되지 않는 문제를 전달</td><td data-label="결과">1.5~2m 거리에서 120프레임 중 0~1프레임 인식</td></tr>
+              <tr><th scope="row">10.9</th><td data-label="직접 해 보고 알게 된 것">키넥트라면 달라질지 확인이 필요함</td><td data-label="AI에게 지시">나중에 비교할 수 있게 키넥트 연결도 제작</td><td data-label="결과">두 방식을 같은 게임에서 비교 가능</td></tr>
+              <tr><th scope="row">10.16</th><td data-label="직접 해 보고 알게 된 것">웹캠은 적외선 램프 등 필요한 장비가 계속 늘어남</td><td data-label="AI에게 지시">인식률과 설치 효율을 기준으로 비교</td><td data-label="결과">실제 스크린 앞에서 비교해 키넥트 채택</td></tr>
+            </tbody>
+          </table>
+          <div class="pc__pair">
+            <figure><img src="assets/malmoi/ir-webcam.webp?v=3" alt="적외선 웹캠으로 손 인식을 테스트하는 모습" loading="lazy" width="736" height="410"><figcaption><b>비교</b> 적외선 웹캠</figcaption></figure>
+            <figure><img src="assets/malmoi/kinect.webp?v=3" alt="키넥트로 손 인식을 테스트하는 모습" loading="lazy" width="738" height="411"><figcaption><b>채택</b> 키넥트</figcaption></figure>
+          </div>
+
+          <h3 class="case"><span>CASE 3</span>락 게임 : AI가 못 찾은 답을 규칙으로 풀기</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">락 게임 규칙을 바꾼 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 해 보고 알게 된 것</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 해 보고 알게 된 것">박수가 잘 인식되지 않음</td><td data-label="AI에게 지시">박수 대신 주먹 쥐기로 변경</td><td data-label="결과">다른 게임과 같은 입력으로 통일</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 해 보고 알게 된 것">틀린 단어가 화면에 나오지 않음</td><td data-label="AI에게 지시">AI가 코드에서 원인을 찾지 못함 → 정답 모이와 오답 모이를 나누자고 제안</td><td data-label="결과">역할이 다른 모이 두 종류로 구조 변경</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 해 보고 알게 된 것">다른 게임처럼 위치와 상관없이 칠 수 있어야 함</td><td data-label="AI에게 지시">한 번에 하나만, 어디서 주먹을 쥐어도 인정</td><td data-label="결과">단어 한 개씩 등장</td></tr>
+              <tr><th scope="row">4</th><td data-label="직접 해 보고 알게 된 것">단어가 올라오는 사이의 여백이 길면 안 됨</td><td data-label="AI에게 지시">빈 시간은 2초를 넘지 말 것, 피버타임은 더 빠르게</td><td data-label="결과">쉬는 박을 없애 계산상 약 0.15초</td></tr>
+            </tbody>
+          </table>
+          <a class="btn" href="detail-dot/malmoi.html">말모이 상세 보기 →</a>
+        </div>
+      </section>
+
+      <section class="pc__step" id="finish">
+        <div class="pc__head"><b>03</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">HAND-FINISHING</h2>
+          <p>AI의 결과를 그대로 쓰지 않고, 어긋난 부분은 직접 고치거나 작업 방식을 바꿨습니다.</p>
+
+          <h3 class="case">Unity 화면 배치</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>메뉴를 누르면 씬을 자동으로 만들어 주었지만, 손으로 맞춘 배치까지 덮어씀</p></div>
+            <div><em>보정</em><p>씬을 만드는 메뉴를 모두 지우고 직접 배치. AI는 기능 연결만 맡도록 역할을 나눔</p></div>
+          </div>
+          <h3 class="case">요청하지 않은 추가</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>배경을 화면에 맞춰 달라고 했는데 비율 고정 기능과 메뉴까지 덧붙임</p></div>
+            <div><em>보정</em><p>"요청한 것만 한다"를 규칙으로 기록해 다음 작업부터 적용</p></div>
+          </div>
+          <h3 class="case">포트폴리오 사이트의 글자 색</h3>
+          <div class="pc__ba">
+            <div><em>처음 결과</em><p>보조 글자의 명도 대비 3.45:1. 접근성 기준 4.5:1에 못 미침</p></div>
+            <div><em>보정</em><p>색을 바꿔 4.54:1로 개선. 키보드만으로 이동하는 과정도 함께 확인 (2026.11 이전 디자인 기준)</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pc__step" id="criteria">
+        <div class="pc__head"><b>04</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CRITERIA</h2>
+          <p>만들기 전에 기준점을 정하고, 만든 뒤 같은 기준으로 스스로 평가합니다.</p>
+          <table class="pc__research rounds rounds--eval">
+            <caption class="sr">평가 기준과 자기 평가</caption>
+            <thead><tr><th scope="col">기준</th><th scope="col">통과 조건</th><th scope="col">자기 평가</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">의도한 행동만 입력되는가</th><td data-label="통과 조건">둘러보는 손과 고르는 손이 구분된다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>주먹을 쥐는 순간만 입력, 0.5초 간격</td></tr>
+              <tr><th scope="row">몰입이 끊기지 않는가</th><td data-label="통과 조건">락 게임에서 단어 사이가 2초를 넘지 않는다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>계산상 약 0.15초</td></tr>
+              <tr><th scope="row">실제 환경에서 되는가</th><td data-label="통과 조건">어두운 스크린 앞에서 손이 인식된다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>현장 비교 후 키넥트 채택, 관람 동선 조정</td></tr>
+              <tr><th scope="row">누구나 쓸 수 있는가</th><td data-label="통과 조건">웹 표준 오류 0, KWCAG 2.2 점검</td><td data-label="자기 평가"><i class="mark">보완 중</i>이전 디자인은 오류 0. 지금 디자인 재검사와 화면낭독기 테스트가 남음</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="evidence">
+        <div class="pc__head"><b>05</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">EVIDENCE</h2>
+          <p>AI에게 질문하고 코드를 복사하는 대신, AI가 프로젝트 파일을 직접 읽고 고치게 하는 방식으로 작업합니다.</p>
+          <ul class="stops">
+            <li><b>에이전트 코딩</b><span>Claude Code가 Unity 스크립트와 씬 파일을 직접 수정하고 변경 내용을 보고</span></li>
+            <li><b>AI용 프로젝트 문서</b><span>팀이 함께 쓰는 <code>CLAUDE.md</code>에 게임 흐름, 수치, 금지 사항을 정리</span></li>
+            <li><b>디자인과 코드 연결</b><span>말모이 웹에서 Figma 디자인 값을 AI가 직접 읽어 화면으로 구현</span></li>
+            <li><b>결과 확인</b><span>Unity 스크립트 전체 컴파일 오류 0 (2026.10.30), 웹은 브라우저를 열어 여러 폭에서 확인</span></li>
+          </ul>
+          <figure class="pc__code">
+            <figcaption>CLAUDE.md <span>말모이 팀 저장소 · 일부</span></figcaption>
+<pre tabindex="0"><code><span class="k">## 흐름</span>
+IntroVideo → StartGame → CharacterSelect → CharacterIntro
+→ (HeeGame | NoGame | AeGame | RakGame) → 결과 카드 → ...
+
+<span class="k">## 씬 (중요)</span>
+이제 모든 씬은 손으로 배치한 상태이므로
+씬 파일(.unity)이나 Unity에서 직접 고친다.
+
+<span class="k">## 규칙</span>
+- 이미지 교체는 같은 파일 이름으로 덮어쓰기
+  <span class="c">(.meta를 지우거나 새로 만들지 말 것 — 씬 연결이 끊김)</span></code></pre>
+          </figure>
+          <figure class="pc__code">
+            <figcaption>작업 규칙 <span>Claude Code에 남긴 기록 · 요약</span></figcaption>
+<pre tabindex="0"><code>10.04  요청한 것만 한다. 추가 기능을 덧붙이지 않는다.
+10.19  손으로 배치한 화면은 다시 만들거나 옮기지 않는다.
+10.19  완성 전에는 팀 저장소에 커밋·푸시하지 않는다.
+10.24  요청 밖의 변경과 삭제는 먼저 허락을 받는다.</code></pre>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pc__step" id="knowledge">
+        <div class="pc__head"><b>06</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">KNOWLEDGE</h2>
+          <p>AI의 결과를 판단하고 고치기 위해 쓰는 지식입니다.</p>
+          <ul class="stops">
+            <li><b>경험 설계</b><span>사용자의 행동을 관찰해 입력 방식과 규칙을 정하는 일</span></li>
+            <li><b>인터랙션 구현</b><span>손 인식, 입력 판정, 게임 흐름을 이해하고 조정하는 일</span></li>
+            <li><b>웹 표준과 접근성</b><span>결과를 기준에 맞춰 점검하고 고치는 일</span></li>
+          </ul>
+          <p class="tools"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Unity (C#)</span><span>Figma</span><span>Claude Code</span></p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="dt__foot">
+      <a class="btn btn--fill" href="index.html">← 메인으로</a>
+      <a class="dt__next" href="detail-dot/malmoi.html"><span>MAIN PROJECT →</span><b>말모이</b></a>
+    </footer>
+  </main>
+  <script src="js/halftone.js?v=20"></script>
+  <script src="js/motion.js?v=1"></script>
+</body>
+</html>

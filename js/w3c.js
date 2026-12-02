@@ -20,7 +20,7 @@
   /* 배포된 주소에서 볼 때만 : W3C 검사기로 이 사이트를 바로 검사하는 링크 */
   if (/^https?:$/.test(location.protocol) && !/^(localhost|127\.|\[::1\])/.test(location.hostname)) {
     const page = location.href.split('#')[0];
-    const css = new URL('css/dakku.css', page).href;
+    const css = new URL('css/dot.css', page).href;
     document.getElementById('w3cLiveHtml').href = 'https://validator.w3.org/nu/?doc=' + encodeURIComponent(page);
     document.getElementById('w3cLiveCss').href = 'https://jigsaw.w3.org/css-validator/validator?profile=css3svg&uri=' + encodeURIComponent(css);
     document.getElementById('w3cLive').hidden = false;
