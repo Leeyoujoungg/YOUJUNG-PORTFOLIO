@@ -5,22 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>말모이 — YOUJUNG PORTFOLIO</title>
   <meta name="description" content="잊고 있던 감정 단어를 찾는 인터랙티브 체험형 리듬게임, 말모이">
-  <link rel="icon" href="../assets/favicon.svg?v=3" type="image/svg+xml">
-  <link rel="icon" href="../assets/favicon-64.png?v=3" type="image/png" sizes="64x64">
-  <link rel="shortcut icon" href="../assets/favicon.ico?v=3">
-  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=3">
+  <link rel="icon" href="../assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-64.png?v=4" type="image/png" sizes="64x64">
+  <link rel="shortcut icon" href="../assets/favicon.ico?v=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="../css/dakku.css?v=14">
-  <link rel="stylesheet" href="../css/detail.css?v=20261125f">
+  <link rel="stylesheet" href="../css/dot.css?v=97">
+  <link rel="stylesheet" href="../css/detail.css?v=7">
+  <link rel="stylesheet" href="../css/motion.css?v=3">
 </head>
 <body class="scrolled detail">
   <a class="skip" href="#main">본문 바로가기</a>
 
   <header class="top top--detail">
-    <a class="top__home" href="../index.html" aria-label="YOJG, 메인으로 이동">YOJG</a>
+    <a class="top__home" href="../index.html" aria-label="YOJG, 메인으로 이동"><i aria-hidden="true"></i>YOJG</a>
     <nav class="nav" aria-label="메인 메뉴">
       <a href="../index.html#projects">← PROJECTS</a>
     </nav>
@@ -28,80 +28,151 @@
 
   <main class="dt" id="main" tabindex="-1">
     <header class="dt__hero">
-      <p class="dt__meta">MAIN PROJECT · 8인 프로젝트 · 2026.09 ~ 진행 중</p>
-      <h1>말모이</h1>
+      <p class="dt__meta">MAIN PROJECT · 8인 프로젝트 · 2026.09 ~ 2026.11</p>
+      <h1 style="--n:2.6"><span class="sr">말모이</span><span class="ht" data-text="말모이" data-cols="88" data-dense aria-hidden="true"></span></h1>
       <p class="dt__lead">잊고 있던 감정 단어를 찾는 인터랙티브 체험형 리듬게임</p>
+      <div class="dt__links"><a class="btn btn--fill" href="../process/malmoi.html">AI 협업 제작 프로세스 보기 →</a></div>
     </header>
 
-    <!-- 대표 이미지 → 옆으로 넘기면 플레이 영상 -->
-    <div class="dt__slider" id="dtSlider" role="region" aria-roledescription="carousel" aria-label="말모이 대표 이미지와 플레이 영상">
-      <div class="dt__track" id="dtTrack" tabindex="0">
+    <!-- 보기 전환 : 게임 화면 영상 / 전시 현장 시연 영상 · 사진 -->
+    <div class="dt__tabs" role="tablist" aria-label="말모이 영상 보기">
+      <button type="button" role="tab" id="tabPlay" aria-controls="dtPlaySlider" aria-selected="true">게임 화면 영상</button>
+      <button type="button" role="tab" id="tabField" aria-controls="dtFieldPanel" aria-selected="false" tabindex="-1">현장 시연 영상 · 사진</button>
+    </div>
+
+    <!-- 1) 대표 이미지 → 옆으로 넘기면 게임별 플레이 영상 -->
+    <div class="dt__slider" id="dtPlaySlider" role="tabpanel" aria-labelledby="tabPlay" aria-roledescription="carousel">
+      <div class="dt__track" tabindex="0">
         <div class="dt__slide dt__cover" role="img" aria-label="말모이 대표 이미지"></div>
         <div class="dt__slide">
-          <video src="../assets/malmoi-play.mp4" poster="../assets/malmoi-play-poster.webp" muted loop playsinline controls preload="metadata" aria-label="희 게임 플레이 영상"></video>
+          <video src="../assets/malmoi/play.mp4" poster="../assets/malmoi/play-poster.webp" muted loop playsinline controls preload="metadata" aria-label="희 게임 플레이 영상"></video>
         </div>
         <div class="dt__slide">
-          <video src="../assets/malmoi-no.mp4" poster="../assets/malmoi-no-poster.webp" muted loop playsinline controls preload="none" aria-label="노 게임 플레이 영상"></video>
+          <video src="../assets/malmoi/no.mp4" poster="../assets/malmoi/no-poster.webp" muted loop playsinline controls preload="none" aria-label="노 게임 플레이 영상"></video>
         </div>
         <div class="dt__slide">
-          <video src="../assets/malmoi-ae.mp4" poster="../assets/malmoi-ae-poster.webp" muted loop playsinline controls preload="none" aria-label="애 게임 플레이 영상"></video>
+          <video src="../assets/malmoi/ae.mp4" poster="../assets/malmoi/ae-poster.webp" muted loop playsinline controls preload="none" aria-label="애 게임 플레이 영상"></video>
         </div>
         <div class="dt__slide">
-          <video src="../assets/malmoi-rak.mp4" poster="../assets/malmoi-rak-poster.webp" muted loop playsinline controls preload="none" aria-label="락 게임 플레이 영상"></video>
+          <video src="../assets/malmoi/rak.mp4" poster="../assets/malmoi/rak-poster.webp" muted loop playsinline controls preload="none" aria-label="락 게임 플레이 영상"></video>
         </div>
       </div>
-      <button class="dt__play" id="dtPlay" type="button">PLAY VIDEO <i aria-hidden="true">→</i></button>
+      <button class="dt__play" type="button">PLAY VIDEO <i aria-hidden="true">→</i></button>
       <div class="dt__bar">
-        <p class="dt__cap" id="dtCap" aria-live="polite"></p>
+        <p class="dt__cap" aria-live="polite"></p>
         <div class="dt__nav">
-          <button type="button" id="dtPrev" aria-label="이전">←</button>
-          <span id="dtCount">01 / 05</span>
-          <button type="button" id="dtNext" aria-label="다음">→</button>
+          <button type="button" class="dt__prev" aria-label="이전">←</button>
+          <span class="dt__count"></span>
+          <button type="button" class="dt__next-btn" aria-label="다음">→</button>
         </div>
       </div>
     </div>
+
+    <!-- 2) 전시 현장 : 한 화면에 — 위 줄 시연 영상, 아래 줄 부스 사진 (사진은 자르지 않음) -->
+    <div class="dt__field" id="dtFieldPanel" role="tabpanel" aria-labelledby="tabField" hidden>
+      <h2 class="dt__field-head"><b>VIDEO</b>현장 시연 영상</h2>
+      <div class="dt__row dt__row--video">
+        <figure>
+          <video src="../assets/malmoi/field2.mp4" poster="../assets/malmoi/field2-poster.webp" playsinline controls preload="none" aria-label="전시 현장에서 관람객이 손을 움직여 리듬게임을 플레이하는 영상"></video>
+          <figcaption>관람객이 스크린 앞에서 손을 움직여 플레이하는 모습</figcaption>
+        </figure>
+        <figure class="dt__tall">
+          <video src="../assets/malmoi/field1.mp4" poster="../assets/malmoi/field1-poster.webp" playsinline controls preload="none" aria-label="전시 현장에서 주먹을 들어 올려 단어를 고르는 영상"></video>
+          <figcaption>주먹을 쥐어 올려 고르는 장면</figcaption>
+        </figure>
+      </div>
+      <h2 class="dt__field-head"><b>PHOTO</b>전시 부스 사진</h2>
+      <div class="dt__row">
+        <figure class="dt__tall"><img src="../assets/malmoi/booth1.jpg" alt="인터미디어 스튜디오 전시 부스. 벽에 캐릭터 네 명의 포스터, 책상 위 모니터에 말모이 소개 웹 첫 화면" width="1500" height="2000" loading="lazy"><figcaption>인터미디어 스튜디오 403B</figcaption></figure>
+        <figure><img src="../assets/malmoi/booth2.jpg" alt="모니터에 띄운 말모이 소개 웹과 책상 위 굿즈" width="2000" height="1500" loading="lazy"><figcaption>소개 웹과 굿즈</figcaption></figure>
+        <figure><img src="../assets/malmoi/booth3.jpg" alt="비스듬히 본 소개 웹 화면과 캐릭터 명함 · 배지 · 틴케이스" width="2000" height="1500" loading="lazy"><figcaption>명함 · 배지 · 틴케이스</figcaption></figure>
+      </div>
+    </div>
+
     <script>
       (() => {
-        const track = document.getElementById('dtTrack');
-        const videos = [...track.children].map(s => s.querySelector('video'));
-        const prev = document.getElementById('dtPrev'), next = document.getElementById('dtNext');
-        const cap = document.getElementById('dtCap'), count = document.getElementById('dtCount');
-        const play = document.getElementById('dtPlay');
         const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
         const SOUND = ' · 소리는 영상 우측 하단에서 켤 수 있습니다';
-        const CAPS = ['(COVER) 옆으로 넘기면 희·노·애·락 게임별 플레이 영상을 볼 수 있습니다',
-                      '(희) 기쁨의 요정 피오의 게임 플레이 화면' + SOUND,
-                      '(노) 다가오는 단어판을 주먹 쥐기로 격파하는 플레이 화면' + SOUND,
-                      '(애) 손을 쥐었다 펴서 빗방울 단어를 우산으로 막는 플레이 화면' + SOUND,
-                      '(락) 정답 슬로건이 올라올 때 박수로 응답하는 플레이 화면' + SOUND];
-        const N = track.children.length;
-        let idx = -1;
-        const go = i => track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
-        const update = () => {
-          const i = Math.round(track.scrollLeft / track.clientWidth);
-          if (i === idx) return;
-          idx = i;
-          cap.textContent = CAPS[i];
-          count.textContent = `0${i + 1} / 0${N}`;
-          prev.disabled = i === 0; next.disabled = i === N - 1;
-          play.hidden = i !== 0;
-          /* 영상 슬라이드에 오면 재생, 벗어나면 멈춤 (움직임 줄이기 사용자는 직접 재생) */
-          videos.forEach((v, k) => {
-            if (!v) return;
-            if (k === i && !reduce) v.play().catch(() => {});
-            else if (k !== i) v.pause();
-          });
+        const CAPS = {
+          dtPlaySlider: ['(COVER) 옆으로 넘기면 희·노·애·락 게임별 플레이 영상을 볼 수 있습니다',
+                         '(희) 기쁨의 요정 피오의 게임 플레이 화면' + SOUND,
+                         '(노) 다가오는 단어판을 주먹 쥐기로 격파하는 플레이 화면' + SOUND,
+                         '(애) 손을 쥐었다 펴서 빗방울 단어를 우산으로 막는 플레이 화면' + SOUND,
+                         '(락) 정답 슬로건이 올라올 때 박수로 응답하는 플레이 화면' + SOUND]
         };
-        track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-        addEventListener('resize', () => { track.scrollLeft = idx * track.clientWidth; });
-        prev.addEventListener('click', () => go(idx - 1));
-        next.addEventListener('click', () => go(idx + 1));
-        play.addEventListener('click', () => go(1));
-        track.addEventListener('keydown', e => {
-          if (e.key === 'ArrowRight' && idx < N - 1) { e.preventDefault(); go(idx + 1); }
-          if (e.key === 'ArrowLeft' && idx > 0) { e.preventDefault(); go(idx - 1); }
+
+        /* 영상은 한 번에 하나만 : 하나를 틀면 나머지는 멈춤 */
+        document.addEventListener('play', e => {
+          document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); });
+        }, true);
+
+        /* 슬라이더 하나 : 넘기기 · 번호 · 설명 · 보이는 영상만 재생 */
+        const makeSlider = root => {
+          const track = root.querySelector('.dt__track');
+          const videos = [...track.children].map(s => s.querySelector('video'));
+          const prev = root.querySelector('.dt__prev'), next = root.querySelector('.dt__next-btn');
+          const cap = root.querySelector('.dt__cap'), count = root.querySelector('.dt__count');
+          const play = root.querySelector('.dt__play');
+          const caps = CAPS[root.id], N = track.children.length;
+          let idx = -1;
+          const go = i => track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+          const update = () => {
+            if (root.closest('[hidden]')) return; /* 숨은 탭 안에서는 계산하지 않음 */
+            const i = Math.round(track.scrollLeft / track.clientWidth);
+            if (i === idx) return;
+            idx = i;
+            cap.textContent = caps[i];
+            count.textContent = `0${i + 1} / 0${N}`;
+            prev.disabled = i === 0; next.disabled = i === N - 1;
+            if (play) play.hidden = i !== 0;
+            /* 소리 없는 게임 영상만 자동 재생, 현장 영상(소리 있음)은 직접 재생 */
+            videos.forEach((v, k) => {
+              if (!v) return;
+              if (k === i && v.muted && !reduce) v.play().catch(() => {});
+              else if (k !== i) v.pause();
+            });
+          };
+          track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+          addEventListener('resize', () => { if (!root.closest('[hidden]')) track.scrollLeft = idx * track.clientWidth; });
+          prev.addEventListener('click', () => go(idx - 1));
+          next.addEventListener('click', () => go(idx + 1));
+          if (play) play.addEventListener('click', () => go(1));
+          track.addEventListener('keydown', e => {
+            if (e.key === 'ArrowRight' && idx < N - 1) { e.preventDefault(); go(idx + 1); }
+            if (e.key === 'ArrowLeft' && idx > 0) { e.preventDefault(); go(idx - 1); }
+          });
+          update();
+          return {
+            show() { root.hidden = false; track.scrollLeft = 0; idx = -1; update(); },
+            hide() { root.hidden = true; videos.forEach(v => v && v.pause()); }
+          };
+        };
+
+        /* 탭 : 누르거나 ← → 키로 두 보기를 오감 */
+        const tabs = [...document.querySelectorAll('.dt__tabs [role=tab]')];
+        /* 현장 패널 : 넘기지 않고 보이기 · 숨기기만 */
+        const makePanel = root => ({
+          show() { root.hidden = false; },
+          hide() { root.hidden = true; root.querySelectorAll('video').forEach(v => v.pause()); }
         });
-        update();
+        const sliders = tabs.map(t => {
+          const root = document.getElementById(t.getAttribute('aria-controls'));
+          return root.classList.contains('dt__field') ? makePanel(root) : makeSlider(root);
+        });
+        const select = n => tabs.forEach((t, k) => {
+          const on = k === n;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          on ? sliders[k].show() : sliders[k].hide();
+        });
+        tabs.forEach((t, k) => {
+          t.addEventListener('click', () => select(k));
+          t.addEventListener('keydown', e => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            const n = (k + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+            select(n); tabs[n].focus();
+          });
+        });
       })();
     </script>
 
@@ -114,7 +185,7 @@
       <dl class="dt__info pc__span">
         <div><dt>ROLE</dt><dd>프로그래밍 (Unity · 손 인식 · 리듬 판정)</dd></div>
         <div><dt>TEAM</dt><dd>OCTAVE 8인 (기획 2 · 디자인 2 · 프로그래머 2)</dd></div>
-        <div><dt>PERIOD</dt><dd>2026.09 ~ 진행 중</dd></div>
+        <div><dt>PERIOD</dt><dd>2026.09 ~ 2026.11</dd></div>
         <div><dt>STACK</dt><dd>Unity · C# · MediaPipe Hands</dd></div>
       </dl>
       <div class="kn pc__span">
@@ -236,5 +307,7 @@ void Update()
       <a class="dt__next" href="div.html"><span>NEXT PROJECT →</span><b>DIV</b></a>
     </footer>
   </main>
+  <script src="../js/halftone.js?v=21"></script>
+  <script src="../js/motion.js?v=1"></script>
 </body>
 </html>
