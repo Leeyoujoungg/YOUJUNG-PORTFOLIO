@@ -24,17 +24,6 @@ const setMenu = open => { nav.classList.toggle('open', open); toggle.setAttribut
 toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
 nav.addEventListener('click', e => { if (e.target.tagName === 'A') setMenu(false); });
 
-/* ----- SKILLS : 숙련도 = 점 10개 중 채운 개수 ----- */
-document.querySelectorAll('.skill[data-level]').forEach(li => {
-  const v = +li.dataset.level, n = Math.round(v / 10);
-  const m = document.createElement('span');
-  m.className = 'meter';
-  m.setAttribute('role', 'img');
-  m.setAttribute('aria-label', `숙련도 ${v}%`);
-  m.innerHTML = `<span class="meter__dots">${Array.from({ length: 10 }, (_, i) => `<i class="${i < n ? 'on' : ''}" style="--i:${i}"></i>`).join('')}</span><em aria-hidden="true">${v}%</em>`;
-  li.append(m);
-});
-
 /* ----- 등장 ----- */
 document.querySelectorAll('.pj .card').forEach((el, i) => el.style.setProperty('--d', `${(i % 3) * .14}s`));
 const revObs = new IntersectionObserver(es => es.forEach(e => {
@@ -43,7 +32,6 @@ const revObs = new IntersectionObserver(es => es.forEach(e => {
   revObs.unobserve(e.target);
 }), { threshold: .12 });
 document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
-if (reduce) body.classList.add('is-static');
 
 /* ----- CONTACT : 메일 앱 열기 ----- */
 const form = document.getElementById('mailForm');

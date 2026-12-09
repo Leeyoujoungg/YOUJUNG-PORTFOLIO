@@ -35,7 +35,8 @@ class Halftone {
   }
 
   wide() { return matchMedia('(min-width: 861px)').matches; }
-  stretch() { return 'stretch' in this.el.dataset && this.wide(); }
+  /* data-squash : 가로로 넓힌 비율(가로 배율 ÷ 세로 배율)을 고정 → 어떤 화면에서도 같은 모양으로 크기만 바뀜 */
+  stretch() { return 'stretch' in this.el.dataset && ('squash' in this.el.dataset || this.wide()); }
 
   /* data-avoid : 이 글자들의 줄마다 자리를 재서 점이 피해 가게 함 */
   avoid() {
@@ -83,10 +84,11 @@ class Halftone {
       const parts = (stretch ? [...text] : [text]).map((ch, i) => { const b = ox.measureText(ch); return { k: stretch ? (TIGHT[ch + text[i + 1]] || 0) * cell : 0, ch, l: b.actualBoundingBoxLeft, r: b.actualBoundingBoxRight }; });
       let sx = fs / 100, sy = fs / 100, gap = 0;
       if (stretch) {
-        H = Math.round(this.el.clientHeight);
-        sy = (H - pad * 2) / (asc + dsc);
         gap = cell * .35;
         sx = (W - cell * .8 - gap * (parts.length - 1) + parts.reduce((s, p) => s + p.k, 0)) / parts.reduce((s, p) => s + p.l + p.r, 0);
+        const squash = +this.el.dataset.squash;
+        if (squash) { sy = sx / squash; H = Math.round((asc + dsc) * sy + pad * 2); }
+        else { H = Math.round(this.el.clientHeight); sy = (H - pad * 2) / (asc + dsc); }
       }
       o.width = W; o.height = H;
       const g = document.createElement('canvas');

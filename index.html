@@ -18,10 +18,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="css/dot.css?v=94">
-  <link rel="stylesheet" href="css/process.css?v=4">
+  <link rel="stylesheet" href="css/dot.css?v=97">
+  <link rel="stylesheet" href="css/process.css?v=13">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="css/motion.css?v=2">
+  <link rel="stylesheet" href="css/motion.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
@@ -33,7 +33,6 @@
       <a href="#about" data-link="about">About</a>
       <a href="#projects" data-link="projects">Projects</a>
       <a href="#process" data-link="process">Process</a>
-      <a href="#skills" data-link="skills">Skills</a>
       <a href="#contact" data-link="contact">Contact</a>
     </nav>
   </header>
@@ -43,17 +42,18 @@
     <section class="hero" id="home" data-section>
       <h1 class="sr">YOJG PORTFOLIO</h1>
       <div class="hero__word">
-        <div class="ht ht--hero" data-text="YOJG" data-cols="140" data-maxh="46" data-stretch data-flow aria-hidden="true"></div>
+        <div class="ht ht--hero" data-text="YOJG" data-cols="140" data-stretch data-squash="1.95" data-flow aria-hidden="true"></div>
       </div>
 
       <div class="hero__grid">
         <div class="ht ht--field" data-field="fade" data-cols="48" data-cols-wide="74" data-avoid=".hero__grid p" data-dense data-flow data-react aria-hidden="true"></div>
-        <a class="tag" href="#projects" aria-label="2026, 프로젝트로 이동">2026</a>
+        <a class="tag" href="#process" aria-label="AI-NATIVE, AI 협업 제작 프로세스로 이동">AI-NATIVE</a>
         <p class="hero__slogan">경험을 연결하는<br>개발자 <strong>이유정</strong></p>
         <p class="hero__role">Design &amp; Interaction<br>Developer</p>
+        <p class="hero__note">기획 · 디자인 · 개발을 AI와 함께 만들고,<br>직접 실행해 보며 다듬습니다.</p>
       </div>
 
-      <div class="ht ht--hero2" data-text="PORTFOLIO" data-cols="168" data-stretch data-flow aria-hidden="true"></div>
+      <div class="ht ht--hero2" data-text="PORTFOLIO" data-cols="168" data-stretch data-squash="1.81" data-flow aria-hidden="true"></div>
 
       <div class="hero__foot">
         <a class="badge" href="#about" aria-label="소개로 이동">
@@ -106,7 +106,7 @@
           </div>
           <div class="card__body">
             <p class="card__meta"><span><span class="card__no">01</span>INTERACTIVE GAME</span><i aria-hidden="true">↗</i></p>
-            <h3><a class="card__link" href="detail-dot/malmoi.html">말모이</a> <em>8인 프로젝트 · 메인</em></h3>
+            <h3><a class="card__link" href="detail/malmoi.html">말모이</a> <em>8인 프로젝트 · 메인</em></h3>
             <p class="card__desc">잊고 있던 감정 단어를 찾는 인터랙티브 체험형 리듬게임</p>
             <small>프로그래밍 · 2026.09 ~ 11</small>
           </div>
@@ -118,7 +118,7 @@
           </div>
           <div class="card__body">
             <p class="card__meta"><span><span class="card__no">02</span>WEB / UI DESIGN</span><i aria-hidden="true">↗</i></p>
-            <h3><a class="card__link" href="detail-dot/div.html">DIV</a> <em>3인 프로젝트</em></h3>
+            <h3><a class="card__link" href="detail/div.html">DIV</a> <em>3인 프로젝트</em></h3>
             <p class="card__desc">기부 이후 경험을 연결하는 기부 서비스 소개 웹사이트</p>
             <small>웹 디자인 · 프로그래밍 · 2026.03 ~ 06</small>
           </div>
@@ -130,7 +130,7 @@
           </div>
           <div class="card__body">
             <p class="card__meta"><span><span class="card__no">03</span>SERIOUS GAME</span><i aria-hidden="true">↗</i></p>
-            <h3><a class="card__link" href="detail-dot/islife.html">Is Life</a> <em>1인 프로젝트</em></h3>
+            <h3><a class="card__link" href="detail/islife.html">Is Life</a> <em>1인 프로젝트</em></h3>
             <p class="card__desc">경제적 불안정 삶을 체험하는 시리어스 게임</p>
             <small>2026.05 ~ 06</small>
           </div>
@@ -142,32 +142,33 @@
           </div>
           <div class="card__body">
             <p class="card__meta"><span><span class="card__no">04</span>WEB / EDITORIAL</span><i aria-hidden="true">↗</i></p>
-            <h3><a class="card__link" href="detail-dot/dojagi.html">도자기</a> <em>1인 프로젝트</em></h3>
+            <h3><a class="card__link" href="detail/dojagi.html">도자기</a> <em>1인 프로젝트</em></h3>
             <p class="card__desc">한국 전통 도자기를 소개하는 웹사이트</p>
             <small>2026.05 ~ 06</small>
           </div>
         </article>
 
-        <article class="card reveal" id="pj-thailand">
+        <article class="card reveal" id="pj-stillwanted">
           <div class="card__media">
-            <img src="assets/p-thailand.webp" alt="" width="1919" height="1027" loading="lazy">
+            <img src="assets/p-stillwanted.webp?v=2" alt="" width="1919" height="1079" loading="lazy">
           </div>
           <div class="card__body">
-            <p class="card__meta"><span><span class="card__no">05</span>GRAPHIC / WEB DESIGN</span><i aria-hidden="true">↗</i></p>
-            <h3><a class="card__link" href="detail-dot/thailand.html">Thailand</a> <em>1인 프로젝트</em></h3>
-            <p class="card__desc">태국 음식 문화를 소개하는 웹페이지 디자인</p>
-            <small>웹 디자인 · 2024.09 ~ 12</small>
+            <p class="card__meta"><span><span class="card__no">05</span>INTERACTIVE WEB</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail/stillwanted.html">Still Wanted</a> <em>1인 프로젝트</em></h3>
+            <p class="card__desc">수배 포스터 속 정체 모를 사람을 쫓는 인터랙티브 자기소개 웹</p>
+            <small>2026.12</small>
           </div>
         </article>
 
-        <!-- 여섯 번째 프로젝트 자리 : 내용이 정해지면 다른 카드처럼 채우기 -->
-        <article class="card card--empty reveal" id="pj-06">
+        <article class="card reveal" id="pj-docks">
           <div class="card__media">
-            <div class="ht ht--field" data-field="fade" data-cols="34" data-dense data-react aria-hidden="true"></div>
+            <img src="assets/p-docks.webp" alt="" width="1920" height="945" loading="lazy">
           </div>
           <div class="card__body">
-            <p class="card__meta"><span><span class="card__no">06</span></span></p>
-            <h3>준비 중</h3>
+            <p class="card__meta"><span><span class="card__no">06</span>PIXEL GAME</span><i aria-hidden="true">↗</i></p>
+            <h3><a class="card__link" href="detail/docks.html">안개 항구의 심부름꾼</a> <em>1인 프로젝트</em></h3>
+            <p class="card__desc">잃어버린 등대 랜턴을 찾아 주는 2색 픽셀 어드벤처 게임</p>
+            <small>2026.11</small>
           </div>
         </article>
       </div>
@@ -183,76 +184,29 @@
       <p class="prc__lead reveal">기준은 제가 정하고, 만드는 일은 AI와 나누고,<br>마지막은 직접 실행해 보고 고칩니다.</p>
 
       <div class="prc reveal">
-        <h3 class="skl__head"><b>HUMAN–AI LOOP</b><small>01 — 06</small></h3>
+        <h3 class="prc__head"><b>HUMAN–AI LOOP</b><small>01 — 06</small></h3>
         <ol class="loop">
           <li><em class="who">사람</em><b>기준 세우기</b><span>무엇이 되면 완성인지 먼저 정합니다.</span></li>
           <li><em class="who">사람</em><b>범위 지시</b><span>바꿀 것과 건드리지 말 것을 나눠 지시합니다.</span></li>
           <li><em class="who who--ai">AI</em><b>제작</b><span>기존 코드를 읽고 수정하고, 바꾼 곳을 보고합니다.</span></li>
           <li><em class="who">사람</em><b>직접 실행</b><span>Unity와 브라우저, 실제 스크린 앞에서 해 봅니다.</span></li>
           <li><em class="who">사람</em><b>판단과 보정</b><span>남길지 버릴지 정하고, 값과 배치를 고칩니다.</span></li>
-          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>같은 실수가 없도록 문서에 남기고 1번으로 돌아갑니다.</span></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>확정한 기준을 문서로 남기고 1번으로 돌아갑니다.</span></li>
         </ol>
-      </div>
-
-      <div class="prc reveal">
-        <h3 class="skl__head"><b>CASE : 말모이</b><small>01 — 03</small></h3>
-        <div class="flows">
-          <div class="flow">
-            <h4>손 입력</h4>
-            <ol>
-              <li>손을 올려 두면 선택, 3초 대기</li>
-              <li>기다리면 몰입이 떨어져 게임은 주먹으로 분리</li>
-              <li>캐릭터에 손만 올려도 선택되어 주먹으로 변경</li>
-              <li>게임 밖 버튼도 모두 주먹으로 통일</li>
-            </ol>
-          </div>
-          <div class="flow">
-            <h4>인식 장비</h4>
-            <ol>
-              <li>웹캠 화면을 넓히면 느려짐</li>
-              <li>어두운 곳에서 적외선 카메라도 손을 거의 못 찾음</li>
-              <li>비교할 수 있게 키넥트 연결 제작</li>
-              <li>실제 스크린 앞에서 비교해 키넥트 채택</li>
-            </ol>
-          </div>
-          <div class="flow">
-            <h4>락 게임</h4>
-            <ol>
-              <li>박수가 잘 인식되지 않아 주먹으로 변경</li>
-              <li>AI가 오답이 안 나오는 원인을 못 찾음</li>
-              <li>정답 모이와 오답 모이를 나누자고 제안</li>
-              <li>단어 사이 여백을 2초 안으로 제한</li>
-            </ol>
-          </div>
+        <!-- 스킬은 따로 내세우지 않고, 루프 안에서 다루는 도구로만 작게 -->
+        <div class="prc__tools">
+          <h4>TOOLS<small>AI와 함께 다루는 도구</small></h4>
+          <p class="tools"><span>Claude Code</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Three.js</span><span>Unity (C#)</span><span>Figma</span><span>Illustrator</span><span>Photoshop</span></p>
         </div>
-        <a class="btn prc__more" href="process.html">제작 프로세스 전체 보기 →</a>
+        <a class="btn prc__more" href="process.html">쓴 AI 도구 · 프로젝트별 프로세스 보기 →</a>
       </div>
-    </section>
-
-    <!-- ===== SKILLS : 다루는 정도만 간단히 ===== -->
-    <section class="sec" id="skills" data-section>
-      <header class="sh">
-        <h2 class="sh__title">SKILLS</h2>
-        <span class="sh__no">04</span>
-      </header>
-
-      <ul class="lite reveal">
-        <li class="skill" data-level="90"><b>HTML</b></li>
-        <li class="skill" data-level="85"><b>CSS</b></li>
-        <li class="skill" data-level="70"><b>JavaScript</b></li>
-        <li class="skill" data-level="65"><b>React</b></li>
-        <li class="skill" data-level="60"><b>Unity (C#)</b></li>
-        <li class="skill" data-level="85"><b>Figma</b></li>
-        <li class="skill" data-level="75"><b>Illustrator</b></li>
-        <li class="skill" data-level="70"><b>Photoshop</b></li>
-      </ul>
     </section>
 
     <!-- ===== CONTACT ===== -->
     <section class="sec sec--contact" id="contact" data-section>
       <header class="sh">
         <h2 class="sh__title">CONTACT</h2>
-        <span class="sh__no">05</span>
+        <span class="sh__no">04</span>
       </header>
 
       <div class="postcard reveal">
@@ -289,25 +243,26 @@
     <button class="w3c__close" type="button" data-w3c-close aria-label="닫기">✕</button>
     <p class="w3c__eyebrow">WEB STANDARDS</p>
     <h2 class="w3c__title" id="w3cTitle">W3C 웹 표준 검증 통과</h2>
-    <p class="w3c__meta">2026.11.25 다꾸 리뉴얼 후 다시 검사 · Nu Html Checker (vnu 26.11.20) · W3C CSS Validation Service (CSS Level 3 + SVG)</p>
+    <p class="w3c__meta">2026.12.09 다시 검사 · Nu Html Checker (vnu 26.12.9) · W3C CSS Validation Service (CSS Level 3 + SVG)</p>
 
     <ul class="w3c__sum">
-      <li><b>0</b><span>HTML 오류<small>6개 페이지</small></span></li>
-      <li><b>0</b><span>CSS 오류<small>2개 파일</small></span></li>
+      <li><b>0</b><span>HTML 오류<small>14개 페이지</small></span></li>
+      <li><b>0</b><span>CSS 오류<small>4개 파일</small></span></li>
     </ul>
 
     <table class="w3c__table">
       <caption>파일별 결과</caption>
-      <thead><tr><th scope="col">파일</th><th scope="col">처음 검사</th><th scope="col">수정 후</th></tr></thead>
+      <thead><tr><th scope="col">파일</th><th scope="col">오류</th><th scope="col">경고</th></tr></thead>
       <tbody>
-        <tr><th scope="row">index.html</th><td>오류 0</td><td>오류 0</td></tr>
-        <tr><th scope="row">detail/malmoi · div · islife · dojagi · thailand</th><td>오류 0</td><td>오류 0</td></tr>
-        <tr><th scope="row">css/dakku.css</th><td>오류 3</td><td>오류 0</td></tr>
-        <tr><th scope="row">css/detail.css</th><td>오류 0</td><td>오류 0</td></tr>
+        <tr><th scope="row">index.html · process.html</th><td>0</td><td>0</td></tr>
+        <tr><th scope="row">detail/ 프로젝트 상세 6개</th><td>0</td><td>0</td></tr>
+        <tr><th scope="row">process/ 프로젝트별 프로세스 6개</th><td>0</td><td>0</td></tr>
+        <tr><th scope="row">css/dot · detail · process · motion</th><td>0</td><td>안내만</td></tr>
       </tbody>
     </table>
+    <p class="w3c__meta">CSS 경고는 CSS 변수(var)를 정적으로 검사하지 않는다는 안내와 -webkit- 접두사 안내입니다.</p>
 
-    <h3 class="w3c__sub">검사하며 고친 것</h3>
+    <h3 class="w3c__sub">그동안 검사하며 고친 것</h3>
     <ol class="w3c__fix">
       <li><b>연락처 주소 글자 크기</b><span>칸 폭에 맞춰 글자를 줄이려고 쓴 컨테이너 쿼리(<code>container-type</code>, <code>cqi</code>)를 검사기가 인식하지 못해 오류 3개 → 화면 폭(<code>vw</code>) 기준 계산으로 바꿔, 320px~2560px 모든 폭에서 주소가 한 줄로 들어가는 것을 다시 확인</span></li>
       <li><b>프로젝트 카드</b><span><code>&lt;article role="link"&gt;</code>는 표준 오류 → 카드 제목에 실제 링크 <code>&lt;a href&gt;</code>를 넣고 클릭 영역을 카드 전체로 넓혀, 키보드와 화면낭독기에서도 일반 링크로 동작하게 수정</span></li>
@@ -315,8 +270,8 @@
     </ol>
 
     <div class="w3c__shots">
-      <figure><img src="assets/w3c/html.jpg" alt="Nu Html Checker 결과: 오류와 경고 없음" width="800" height="472" loading="lazy"><figcaption>HTML 검사 결과 (index.html)</figcaption></figure>
-      <figure><img src="assets/w3c/css.jpg" alt="W3C CSS 검사 결과: 발견된 오류 없음" width="800" height="472" loading="lazy"><figcaption>CSS 검사 결과 (dakku.css)</figcaption></figure>
+      <figure><img src="assets/w3c/html.jpg?v=20261209b" alt="Nu Html Checker 결과: 오류와 경고 없음" width="800" height="740" loading="lazy"><figcaption>HTML 검사 결과 (index.html)</figcaption></figure>
+      <figure><img src="assets/w3c/css.jpg?v=20261209b" alt="W3C CSS 검사 결과: 발견된 오류 없음" width="800" height="740" loading="lazy"><figcaption>CSS 검사 결과 (dot.css)</figcaption></figure>
     </div>
 
     <p class="w3c__live" id="w3cLive" hidden>
@@ -326,9 +281,9 @@
     </p>
   </dialog>
 
-  <script src="js/halftone.js?v=20"></script>
+  <script src="js/halftone.js?v=21"></script>
   <script src="js/motion.js?v=1"></script>
-  <script src="js/dot.js?v=10"></script>
+  <script src="js/dot.js?v=11"></script>
   <script src="js/w3c.js?v=20261202"></script>
 </body>
 </html>
