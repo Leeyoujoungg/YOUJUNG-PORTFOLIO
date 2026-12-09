@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>도자기 제작 프로세스 — YOUJUNG PORTFOLIO</title>
+  <meta name="description" content="도자기 웹사이트를 Claude Code와 함께 React로 만들고, 직접 실행하며 다듬은 제작 프로세스">
+  <link rel="icon" href="../../assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-64.png?v=4" type="image/png" sizes="64x64">
+  <link rel="shortcut icon" href="../../assets/favicon.ico?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../css/dot.css?v=97">
+  <link rel="stylesheet" href="../../css/detail.css?v=7">
+  <link rel="stylesheet" href="../../css/process.css?v=13">
+  <link rel="stylesheet" href="../../css/motion.css?v=3">
+</head>
+<body class="scrolled detail">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="top top--detail">
+    <a class="top__home" href="../../index.html" aria-label="YOJG, 메인으로 이동"><i aria-hidden="true"></i>YOJG</a>
+    <nav class="nav" aria-label="메인 메뉴">
+      <a href="../process.html#projects">← PROCESS</a>
+    </nav>
+  </header>
+
+  <main class="dt" id="main" tabindex="-1">
+    <header class="dt__hero">
+      <p class="dt__meta">PROCESS · WEB / EDITORIAL · 1인 프로젝트 · 2026.05 ~ 2026.06</p>
+      <h1 style="--n:2.6"><span class="sr">도자기 제작 프로세스</span><span class="ht" data-text="도자기" data-cols="88" data-dense aria-hidden="true"></span></h1>
+      <p class="dt__lead">화면의 분위기는 제가 Figma로 정하고, React로 옮기는 일은 Claude Code와 나누고, 직접 실행해 보며 고쳤습니다.</p>
+      <div class="dt__links">
+        <a class="btn" href="../detail/dojagi.html">프로젝트 상세 보기 →</a>
+      </div>
+    </header>
+
+    <section class="dt__sec pc__step" id="loop">
+      <div class="pc__head"><b>01</b></div>
+      <div class="pc__body">
+        <h2 class="pc__title">HUMAN–AI LOOP</h2>
+        <p>페이지 하나를 만들 때마다 같은 순서를 반복했습니다.</p>
+        <ol class="loop">
+          <li><em class="who">사람</em><b>기준 세우기</b><span>크림 · 베이지 톤과 큰 한자 타이포의 Figma 시안과 같아야 완성.</span><small><i>AI</i>6개 페이지에 담을 내용의 순서를 정리</small></li>
+          <li><em class="who">사람</em><b>범위 지시</b><span>시안 캡처를 첨부하고, 만들 페이지 하나만 지시.</span><small><i>AI</i>시안을 컴포넌트 단위로 나눠 구조를 제안</small></li>
+          <li><em class="who who--ai">AI</em><b>제작</b><span>페이지 전환, 모달 · 슬라이드, 시대별 스크롤을 만들고 바꾼 곳을 보고.</span><small><i>AI</i>프로젝트 파일을 읽고 React 컴포넌트 수정</small></li>
+          <li><em class="who">사람</em><b>직접 실행</b><span>스크롤, 사이드바, 화살표 버튼으로 각각 이동해 봄.</span><small><i>AI</i>표시가 어긋나는 원인을 코드에서 찾음</small></li>
+          <li><em class="who">사람</em><b>판단과 보정</b><span>글자 크기와 여백, 이동 방식을 남길지 고칠지 정함.</span><small><i>AI</i>제가 정한 구조(값을 한 곳에서만)로 다시 수정</small></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>페이지를 떠날 때는 항상 이벤트를 정리하도록 규칙을 정함.</span><small><i>AI</i>정리 함수를 다른 페이지의 이벤트에도 적용</small></li>
+        </ol>
+
+        <h3 class="case">단계별로 나눈 일</h3>
+        <table class="pc__research rounds stages">
+          <caption class="sr">기획 · 디자인 · 개발 단계별 사람과 AI의 역할</caption>
+          <thead><tr><th scope="col">단계</th><th scope="col">내가 정한 것</th><th scope="col">AI가 한 일</th><th scope="col">직접 보정</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">기획</th><td data-label="내가 정한 것">역사 · 종류 · 탐색 · 제작 · 관리 6개 페이지 구성</td><td data-label="AI가 한 일">페이지마다 담을 내용의 순서 정리</td><td data-label="직접 보정">소개할 도자기와 내용은 자료를 보며 직접 고름</td></tr>
+            <tr><th scope="row">디자인</th><td data-label="내가 정한 것">크림 · 베이지 톤, 큰 한자 타이포(陶瓷器), Figma 시안</td><td data-label="AI가 한 일">시안을 컴포넌트 단위로 나눠 구현</td><td data-label="직접 보정">글자 크기와 여백을 시안과 직접 비교하며 맞춤</td></tr>
+            <tr><th scope="row">개발</th><td data-label="내가 정한 것">페이지 전환, 카드 모달 · 이미지 슬라이드, 탭</td><td data-label="AI가 한 일"><code>useState</code> · <code>useEffect</code>로 상태와 이벤트 구현</td><td data-label="직접 보정">페이지가 바뀔 때 스크롤 이벤트를 해제하도록 정리</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="dt__sec">
+      <section class="pc__step" id="case">
+        <div class="pc__head"><b>02</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CASE</h2>
+          <h3 class="case"><span>CASE 1</span>스크롤과 사이드바가 가리키는 시대가 다름</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">현재 시대 표시 문제를 고친 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">스크롤 · 사이드바 · 화살표마다 현재 시대 표시가 다름</td><td data-label="AI에게 지시">세 방식의 표시가 왜 다른지 원인부터</td><td data-label="결과">세 방식이 각자 값을 바꾸고 있었음</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">세 방식 모두 결국 스크롤을 움직임</td><td data-label="AI에게 지시">스크롤 위치 한 곳에서만 현재 시대를 정하게</td><td data-label="결과">어떤 방식으로 이동해도 표시 일치</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 실행해 발견한 문제">페이지를 옮기면 스크롤 이벤트가 쌓임</td><td data-label="AI에게 지시">페이지를 떠날 때 이벤트 해제</td><td data-label="결과"><code>useEffect</code> 정리 함수 추가</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="finish">
+        <div class="pc__head"><b>03</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">HAND-FINISHING</h2>
+          <p>AI의 결과를 그대로 쓰지 않고, 시안과 실제 사용에 맞춰 직접 고쳤습니다.</p>
+          <h3 class="case">시안과 다른 타이포</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>구성은 맞지만 큰 한자 타이포와 여백의 비율이 시안과 다름</p></div>
+            <div><em>보정</em><p>Figma 시안과 나란히 놓고 글자 크기와 여백을 직접 맞춤</p></div>
+          </div>
+          <h3 class="case">카드 자세히 보기</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>카드를 누르면 설명 글만 나오는 화면</p></div>
+            <div><em>보정</em><p>모달 안에서 이미지를 넘겨 보는 슬라이드를 더해 도자기 모습을 여러 각도로</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pc__step" id="criteria">
+        <div class="pc__head"><b>04</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CRITERIA</h2>
+          <p>만들기 전에 기준점을 정하고, 만든 뒤 같은 기준으로 스스로 평가했습니다.</p>
+          <table class="pc__research rounds rounds--eval">
+            <caption class="sr">평가 기준과 자기 평가</caption>
+            <thead><tr><th scope="col">기준</th><th scope="col">통과 조건</th><th scope="col">자기 평가</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">시안과 같은가</th><td data-label="통과 조건">톤과 타이포가 Figma 시안과 같다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>시안과 직접 비교하며 조정</td></tr>
+              <tr><th scope="row">어떻게 이동해도 같은가</th><td data-label="통과 조건">세 가지 이동 방식의 현재 시대 표시가 같다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>값을 한 곳에서만 정함</td></tr>
+              <tr><th scope="row">페이지가 바뀌어도 가벼운가</th><td data-label="통과 조건">떠난 페이지의 이벤트가 남지 않는다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>정리 함수로 이벤트 해제</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="evidence">
+        <div class="pc__head"><b>05</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">EVIDENCE</h2>
+          <p>AI가 프로젝트 파일을 직접 읽고 고치게 하고, 결과는 브라우저에서 직접 확인했습니다.</p>
+          <div class="ai">
+            <article class="ai__card">
+              <h3>Claude Code<small>React 페이지 전환 · 시대별 스크롤</small></h3>
+              <ul class="ai__fn">
+                <li>파일 읽기 · 수정</li>
+                <li>코드 검색</li>
+                <li>이미지 첨부 (Figma 시안 캡처)</li>
+                <li>오류 원인 찾기</li>
+              </ul>
+            </article>
+          </div>
+          <a class="btn" href="../detail/dojagi.html">핵심 코드는 상세 페이지에서 →</a>
+        </div>
+      </section>
+
+      <section class="pc__step" id="knowledge">
+        <div class="pc__head"><b>06</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">KNOWLEDGE</h2>
+          <p>AI의 결과를 판단하고 고치기 위해 쓴 지식입니다.</p>
+          <ul class="stops">
+            <li><b>톤 앤 매너 · 타이포그래피</b><span>도자기의 흙빛을 크림 · 베이지 톤으로, 전통의 느낌을 큰 한자 타이포로</span></li>
+            <li><b>React 상태와 생명주기</b><span><code>useState</code>로 페이지를 전환하고, <code>useEffect</code> 정리 함수로 이벤트 해제</span></li>
+            <li><b>하나의 상태로 여러 탐색 연결</b><span>스크롤 · 사이드바 · 화살표가 같은 "현재 시대" 값을 공유</span></li>
+          </ul>
+          <p class="tools"><span>React</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Figma</span><span>Illustrator</span><span>Claude Code</span></p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="dt__foot">
+      <a class="btn btn--fill" href="../process.html#projects">← 프로세스 목록으로</a>
+      <a class="dt__next" href="stillwanted.html"><span>NEXT PROCESS →</span><b>Still Wanted</b></a>
+    </footer>
+  </main>
+  <script src="../../js/halftone.js?v=21"></script>
+  <script src="../../js/motion.js?v=1"></script>
+</body>
+</html>

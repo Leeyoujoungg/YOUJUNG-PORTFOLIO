@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DIV 제작 프로세스 — YOUJUNG PORTFOLIO</title>
+  <meta name="description" content="DIV를 Claude Code와 함께 만들고, 직접 스크롤하며 다듬은 제작 프로세스">
+  <link rel="icon" href="../../assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-64.png?v=4" type="image/png" sizes="64x64">
+  <link rel="shortcut icon" href="../../assets/favicon.ico?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../../css/dot.css?v=97">
+  <link rel="stylesheet" href="../../css/detail.css?v=7">
+  <link rel="stylesheet" href="../../css/process.css?v=13">
+  <link rel="stylesheet" href="../../css/motion.css?v=3">
+</head>
+<body class="scrolled detail">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="top top--detail">
+    <a class="top__home" href="../../index.html" aria-label="YOJG, 메인으로 이동"><i aria-hidden="true"></i>YOJG</a>
+    <nav class="nav" aria-label="메인 메뉴">
+      <a href="../process.html#projects">← PROCESS</a>
+    </nav>
+  </header>
+
+  <main class="dt" id="main" tabindex="-1">
+    <header class="dt__hero">
+      <p class="dt__meta">PROCESS · WEB / UI DESIGN · 3인 중 웹 디자인 · 프로그래밍 · 2026.03 ~ 2026.06</p>
+      <h1 style="--n:1.95"><span class="sr">DIV 제작 프로세스</span><span class="ht" data-text="DIV" data-cols="43" data-dense aria-hidden="true"></span></h1>
+      <p class="dt__lead">팀 기획 안에서 화면은 제가 디자인하고, 스크롤 연출은 Claude Code와 나누고, 직접 스크롤해 보며 고쳤습니다.</p>
+      <div class="dt__links">
+        <a class="btn" href="../detail/div.html">프로젝트 상세 보기 →</a>
+      </div>
+    </header>
+
+    <section class="dt__sec pc__step" id="loop">
+      <div class="pc__head"><b>01</b></div>
+      <div class="pc__body">
+        <h2 class="pc__title">HUMAN–AI LOOP</h2>
+        <p>섹션 하나를 만들 때마다 같은 순서를 반복했습니다.</p>
+        <ol class="loop">
+          <li><em class="who">사람</em><b>기준 세우기</b><span>문제 → 해결 → 앱 소개가 스크롤 순서대로 읽혀야 완성.</span><small><i>AI</i>팀 기획을 바탕으로 섹션 순서와 전달 방식을 정리</small></li>
+          <li><em class="who">사람</em><b>범위 지시</b><span>Illustrator 시안을 보여 주고, 만들 섹션 하나만 지시.</span><small><i>AI</i>첨부한 시안 캡처를 보고 화면 구성을 맞춤</small></li>
+          <li><em class="who who--ai">AI</em><b>제작</b><span>GSAP 스크롤 연출과 앱 화면 전환을 만들고 바꾼 곳을 보고.</span><small><i>AI</i>프로젝트 파일을 읽고 HTML · CSS · JS 수정</small></li>
+          <li><em class="who">사람</em><b>직접 실행</b><span>브라우저에서 위아래로 스크롤하며 연출을 확인.</span><small><i>AI</i>멈춘 애니메이션의 원인을 코드에서 찾음</small></li>
+          <li><em class="who">사람</em><b>판단과 보정</b><span>페이드 길이와 등장 타이밍을 남길지 고칠지 정함.</span><small><i>AI</i>제가 정한 타이밍과 순서로 다시 수정</small></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>알게 된 렌더링 원리를 다음 애니메이션에도 적용.</span><small><i>AI</i>같은 방식의 재시작을 다른 섹션에도 적용</small></li>
+        </ol>
+
+        <h3 class="case">단계별로 나눈 일</h3>
+        <table class="pc__research rounds stages">
+          <caption class="sr">기획 · 디자인 · 개발 단계별 사람과 AI의 역할</caption>
+          <thead><tr><th scope="col">단계</th><th scope="col">내가 정한 것</th><th scope="col">AI가 한 일</th><th scope="col">직접 보정</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">기획</th><td data-label="내가 정한 것">팀 기획을 문제 → 해결 → 앱 소개 순서의 스크롤 이야기로 정리</td><td data-label="AI가 한 일">섹션 순서와 전달 방식 아이디어 정리</td><td data-label="직접 보정">팀 기획 의도에 맞는 순서만 골라 확정</td></tr>
+            <tr><th scope="row">디자인</th><td data-label="내가 정한 것">Illustrator로 그래프 · 폰 목업 · 카드 디자인</td><td data-label="AI가 한 일">시안을 화면으로 옮기는 CSS 구성</td><td data-label="직접 보정">간격과 색을 시안과 직접 비교하며 맞춤</td></tr>
+            <tr><th scope="row">개발</th><td data-label="내가 정한 것">스크롤에 따라 그래프 · 섹션이 바뀌는 연출, 앱 흐름 체험</td><td data-label="AI가 한 일">GSAP ScrollTrigger와 화면 전환 구현</td><td data-label="직접 보정">페이드 길이와 등장 타이밍을 직접 실행해 보며 조정</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="dt__sec">
+      <section class="pc__step" id="case">
+        <div class="pc__head"><b>02</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CASE</h2>
+          <h3 class="case"><span>CASE 1</span>다시 차오르지 않는 그래프 막대</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">그래프 막대 문제를 고친 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">스크롤로 돌아와도 막대가 그대로 멈춰 있음</td><td data-label="AI에게 지시">돌아올 때마다 0에서 다시 차오르게</td><td data-label="결과">0으로 되돌린 뒤 다시 채우는 코드</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">코드는 있는데 여전히 다시 재생되지 않음</td><td data-label="AI에게 지시">왜 안 되는지 원인부터 설명</td><td data-label="결과">같은 프레임의 두 변화가 합쳐진다는 원리</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 실행해 발견한 문제">0인 화면이 먼저 그려져야 함</td><td data-label="AI에게 지시"><code>requestAnimationFrame</code> 두 번으로 순서를 나누기</td><td data-label="결과">돌아올 때마다 다시 차오름</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="case"><span>CASE 2</span>앱 흐름을 웹에서 체험하기</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">앱 체험 섹션을 만든 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">앱 화면을 나열만 하면 흐름이 느껴지지 않음</td><td data-label="AI에게 지시">홈 → 탐색 → 상세 → 결제 → 비밀번호 순서로 넘어가게</td><td data-label="결과">목업 안에서 화면 전환</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">화면이 툭툭 바뀌어 앱 같지 않음</td><td data-label="AI에게 지시">화면 사이에 짧은 페이드</td><td data-label="결과">앱처럼 이어지는 체험</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="finish">
+        <div class="pc__head"><b>03</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">HAND-FINISHING</h2>
+          <p>AI의 결과를 그대로 쓰지 않고, 시안과 실제 스크롤에 맞춰 직접 고쳤습니다.</p>
+          <h3 class="case">시안과 다른 화면</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>구성은 맞지만 간격과 색이 시안과 조금씩 다름</p></div>
+            <div><em>보정</em><p>Illustrator 시안과 나란히 놓고 간격과 색을 직접 맞춤</p></div>
+          </div>
+          <h3 class="case">스크롤 타이밍</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>섹션이 한꺼번에 나타나 이야기 순서가 흐려짐</p></div>
+            <div><em>보정</em><p>문제 → 해결 → 앱 소개가 하나씩 읽히도록 등장 타이밍을 직접 조정</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pc__step" id="criteria">
+        <div class="pc__head"><b>04</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CRITERIA</h2>
+          <p>만들기 전에 기준점을 정하고, 만든 뒤 같은 기준으로 스스로 평가했습니다.</p>
+          <table class="pc__research rounds rounds--eval">
+            <caption class="sr">평가 기준과 자기 평가</caption>
+            <thead><tr><th scope="col">기준</th><th scope="col">통과 조건</th><th scope="col">자기 평가</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">이야기 순서로 읽히는가</th><td data-label="통과 조건">문제 → 해결 → 앱 소개가 스크롤 순서대로 나온다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>ScrollTrigger로 섹션 전환</td></tr>
+              <tr><th scope="row">다시 봐도 같은가</th><td data-label="통과 조건">돌아올 때마다 그래프가 다시 차오른다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>한 프레임을 그린 뒤 재시작</td></tr>
+              <tr><th scope="row">앱처럼 체험되는가</th><td data-label="통과 조건">결제까지의 흐름을 웹에서 따라갈 수 있다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>5단계 화면 전환과 페이드</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="evidence">
+        <div class="pc__head"><b>05</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">EVIDENCE</h2>
+          <p>AI가 프로젝트 파일을 직접 읽고 고치게 하고, 결과는 브라우저에서 직접 확인했습니다.</p>
+          <div class="ai">
+            <article class="ai__card">
+              <h3>Claude Code<small>GSAP 스크롤 연출 · 앱 흐름 시뮬레이션</small></h3>
+              <ul class="ai__fn">
+                <li>파일 읽기 · 수정</li>
+                <li>코드 검색</li>
+                <li>이미지 첨부 (시안 캡처)</li>
+                <li>오류 원인 찾기</li>
+              </ul>
+            </article>
+          </div>
+          <a class="btn" href="../detail/div.html">핵심 코드는 상세 페이지에서 →</a>
+        </div>
+      </section>
+
+      <section class="pc__step" id="knowledge">
+        <div class="pc__head"><b>06</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">KNOWLEDGE</h2>
+          <p>AI의 결과를 판단하고 고치기 위해 쓴 지식입니다.</p>
+          <ul class="stops">
+            <li><b>정보 시각화 · 스크롤 스토리텔링</b><span>기부자 감소라는 문제를 그래프로 보여 주고, 스크롤 순서대로 이야기가 이어지게 구성</span></li>
+            <li><b>브라우저 렌더링 원리</b><span>같은 프레임 안의 스타일 변경은 합쳐진다는 점을 이해하고 변경 순서를 나눔</span></li>
+            <li><b>앱 흐름을 웹으로 옮기기</b><span>앱 화면 흐름을 화면 전환과 짧은 페이드로 이어 웹에서도 앱처럼 체험되게</span></li>
+          </ul>
+          <p class="tools"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GSAP</span><span>Illustrator</span><span>Claude Code</span></p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="dt__foot">
+      <a class="btn btn--fill" href="../process.html#projects">← 프로세스 목록으로</a>
+      <a class="dt__next" href="islife.html"><span>NEXT PROCESS →</span><b>Is Life</b></a>
+    </footer>
+  </main>
+  <script src="../../js/halftone.js?v=21"></script>
+  <script src="../../js/motion.js?v=1"></script>
+</body>
+</html>
