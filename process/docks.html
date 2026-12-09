@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>안개 항구의 심부름꾼 제작 프로세스 — YOUJUNG PORTFOLIO</title>
+  <meta name="description" content="계획을 먼저 받고 단계별로 구현을 맡긴 뒤, 직접 플레이하며 다듬은 안개 항구의 심부름꾼 제작 프로세스">
+  <link rel="icon" href="../assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-64.png?v=4" type="image/png" sizes="64x64">
+  <link rel="shortcut icon" href="../assets/favicon.ico?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../css/dot.css?v=97">
+  <link rel="stylesheet" href="../css/detail.css?v=7">
+  <link rel="stylesheet" href="../css/process.css?v=13">
+  <link rel="stylesheet" href="../css/motion.css?v=3">
+</head>
+<body class="scrolled detail">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="top top--detail">
+    <a class="top__home" href="../index.html" aria-label="YOJG, 메인으로 이동"><i aria-hidden="true"></i>YOJG</a>
+    <nav class="nav" aria-label="메인 메뉴">
+      <a href="../process.html#projects">← PROCESS</a>
+    </nav>
+  </header>
+
+  <main class="dt" id="main" tabindex="-1">
+    <header class="dt__hero">
+      <p class="dt__meta">PROCESS · PIXEL GAME · 1인 프로젝트 · 2026.11</p>
+      <h1 style="--n:8.6"><span class="sr">안개 항구의 심부름꾼 제작 프로세스</span><span class="ht" data-text="안개 항구의 심부름꾼" data-cols="150" data-dense aria-hidden="true"></span></h1>
+      <p class="dt__lead">"3시간 안에 생활형 미니 RPG를 어디까지 만들 수 있을까?" 코드를 쓰기 전에 계획부터 받고, 한 단계씩 Claude Code에 맡긴 뒤, 직접 플레이하며 고쳤습니다.</p>
+      <div class="dt__links">
+        <a class="btn" href="../detail/docks.html">프로젝트 상세 보기 →</a>
+        <a class="btn btn--fill dt__visit" href="https://leeyoujoungg.github.io/DocksGame/" target="_blank" rel="noopener">게임 플레이하기 ↗</a>
+      </div>
+    </header>
+
+    <section class="dt__sec pc__step" id="loop">
+      <div class="pc__head"><b>01</b></div>
+      <div class="pc__body">
+        <h2 class="pc__title">HUMAN–AI LOOP</h2>
+        <p>한 번에 다 만들어 달라고 하지 않고, 계획 → 1단계 → 다음 기능 순서로 나눠 반복했습니다.</p>
+        <ol class="loop">
+          <li><em class="who">사람</em><b>기준 세우기</b><span>목표 시간은 3시간. 작업 전에 참고 이미지, 스타일, 꼭 넣을 기능, 끝까지 지킬 특징을 먼저 적음.</span><small><i>AI</i>기준 항목을 한글 키워드로 함께 정리</small></li>
+          <li><em class="who">사람</em><b>범위 지시</b><span>"지금은 코드를 작성하지 마" — 계획부터 받고, 범위를 제 게임에 맞게 줄임.</span><small><i>AI</i>만들 순서와 단계마다 확인할 방법을 제안</small></li>
+          <li><em class="who who--ai">AI</em><b>제작</b><span>"1단계만 구현" — 이동과 충돌부터 NPC, 퀘스트 순서로.</span><small><i>AI</i>상태와 그리기를 나눈 구조로 파일을 만들고 테스트 방법 설명</small></li>
+          <li><em class="who">사람</em><b>직접 실행</b><span>직접 걷고 점프하고 대화해 보며 결과 화면을 캡처해 비교.</span><small><i>AI</i>내장 브라우저로 실행하고 콘솔 오류 확인</small></li>
+          <li><em class="who">사람</em><b>판단과 보정</b><span>그림자, 시점, 키 배치, 문구를 남길지 고칠지 정함.</span><small><i>AI</i>제가 정한 명암 규칙과 키 배치로 다시 수정</small></li>
+          <li><em class="who">사람</em><em class="who who--ai">AI</em><b>규칙으로 기록</b><span>효과가 확인된 지시 방식을 다음 단계의 기준으로 정리.</span><small><i>AI</i>요청 기록을 분석해 다음 지시에 반영</small></li>
+        </ol>
+
+        <h3 class="case">단계별로 나눈 일</h3>
+        <table class="pc__research rounds stages">
+          <caption class="sr">기획 · 디자인 · 개발 단계별 사람과 AI의 역할</caption>
+          <thead><tr><th scope="col">단계</th><th scope="col">내가 정한 것</th><th scope="col">AI가 한 일</th><th scope="col">직접 보정</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">기획</th><td data-label="내가 정한 것">3시간 안에 만드는 생활형 미니 RPG, 참고 게임 2개의 스타일, 심부름꾼 주인공, 랜턴을 찾으면 등대에 불이 켜지는 이벤트</td><td data-label="AI가 한 일">구현 순서와 단계별 완료 기준 제안</td><td data-label="직접 보정">NPC 2명, 집 꾸미기 제외, 숙소 → 부둣가 맵 이동 추가</td></tr>
+            <tr><th scope="row">디자인</th><td data-label="내가 정한 것">두 가지 색만 쓰는 픽셀 화면, 옆에서 보는 시점</td><td data-label="AI가 한 일">Canvas로 맵 · 인물 · 그림자 그리기</td><td data-label="직접 보정">그림자는 꽉 찬 면, 넘어가는 부분만 점으로</td></tr>
+            <tr><th scope="row">개발</th><td data-label="내가 정한 것">한 번에 한 단계, 기존 구조는 유지</td><td data-label="AI가 한 일">이동 · 충돌 → NPC 대화 → 퀘스트 구현</td><td data-label="직접 보정">점프는 스페이스바, 대화 중 이동 막기, 충돌 영역 표시 제거</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="dt__sec">
+      <section class="pc__step" id="case">
+        <div class="pc__head"><b>02</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CASE</h2>
+          <p>AI가 낸 결과를 직접 해 보고, 제 게임에 맞게 범위와 규칙을 바꿔 간 기록입니다.</p>
+
+          <h3 class="case"><span>CASE 1</span>기획 : 계획을 받아 제 게임으로 줄이기</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">기획 범위를 정한 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">구현 전에 작업 순서와 완료 기준이 필요함</td><td data-label="AI에게 지시">코드는 쓰지 말고 구현 순서와 완료 기준부터</td><td data-label="결과">단계별 계획과 테스트 기준</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">NPC가 많고 집 꾸미기는 제 기획이 아님</td><td data-label="AI에게 지시">NPC는 대화용 · 퀘스트용 2명, 집 꾸미기 제외</td><td data-label="결과">3시간 안에 만들 수 있는 범위</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 실행해 발견한 문제">맵 이동은 꼭 있어야 함</td><td data-label="AI에게 지시">숙소에서 나와 부둣가에서 랜턴을 찾게</td><td data-label="결과">숙소 · 부둣가 맵 2개</td></tr>
+              <tr><th scope="row">4</th><td data-label="직접 실행해 발견한 문제">등대지기가 일을 주려면 주인공이 일꾼이어야 함</td><td data-label="AI에게 지시">기록관 대신 잡일을 맡는 심부름꾼으로</td><td data-label="결과">퀘스트를 받는 이유가 생김</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="case"><span>CASE 2</span>화면 : 두 가지 색의 명암 규칙</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">화면 명암을 정한 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">화면 전체가 어둡게 깔림</td><td data-label="AI에게 지시">그림자가 지는 곳만 어두운 색으로</td><td data-label="결과">밝은 화면에 그림자만 어둡게</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">위에서 내려다봐서 사람 모양이 안 보임</td><td data-label="AI에게 지시">옆에서 보는 2D, 사람 형태가 잘 나오게</td><td data-label="결과">측면 시점으로 변경</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 실행해 발견한 문제">그림자까지 점으로 표시됨</td><td data-label="AI에게 지시">그림자는 면, 그라데이션 부분만 점으로</td><td data-label="결과">2색 픽셀 명암 규칙 완성</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="case"><span>CASE 3</span>몰입 : 게임처럼 보이지 않게</h3>
+          <table class="pc__research rounds">
+            <caption class="sr">몰입을 위해 고친 과정</caption>
+            <thead><tr><th scope="col">순서</th><th scope="col">직접 실행해 발견한 문제</th><th scope="col">AI에게 지시</th><th scope="col">결과</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1</th><td data-label="직접 실행해 발견한 문제">"조작법 안내" 문구에서 게임 티가 남</td><td data-label="AI에게 지시">쪽지는 말없이 주머니에, 대사는 "일 나가기 전에 가방을 챙기자"</td><td data-label="결과">그곳에 사는 사람의 말</td></tr>
+              <tr><th scope="row">2</th><td data-label="직접 실행해 발견한 문제">퀘스트를 받기 전에도 조사하기가 뜸</td><td data-label="AI에게 지시">퀘스트 전에는 조사하기를 숨김</td><td data-label="결과">순서에 맞는 행동만 표시</td></tr>
+              <tr><th scope="row">3</th><td data-label="직접 실행해 발견한 문제">화면이 잘린 것처럼 좁게 느껴짐</td><td data-label="AI에게 지시">양옆으로 더 넓게, 웹 화면을 꽉 차게</td><td data-label="결과">넓어진 게임 화면</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="finish">
+        <div class="pc__head"><b>03</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">HAND-FINISHING</h2>
+          <p>AI의 결과를 그대로 쓰지 않고, 어긋난 부분은 직접 고치거나 요청하는 방식을 바꿨습니다.</p>
+          <h3 class="case">화면 위아래 비네트</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>비네트가 반투명한 막처럼 깔려 화면 전체가 흐려짐</p></div>
+            <div><em>보정</em><p>가장자리는 검정에 가깝게, 안쪽으로 짧은 구간에서 밝아지도록 명도 차이와 전환 구간을 지정</p></div>
+          </div>
+          <h3 class="case">조작 키</h3>
+          <div class="pc__ba">
+            <div><em>AI 결과</em><p>W로 점프, 충돌 영역이 화면에 보이는 상태</p></div>
+            <div><em>보정</em><p>점프는 스페이스바로, 충돌 영역 표시는 지우고 대화 중에는 이동을 막음</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pc__step" id="criteria">
+        <div class="pc__head"><b>04</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">CRITERIA</h2>
+          <p>만들기 전에 기준점을 정하고, 만든 뒤 같은 기준으로 스스로 평가했습니다.</p>
+          <table class="pc__research rounds rounds--eval">
+            <caption class="sr">평가 기준과 자기 평가</caption>
+            <thead><tr><th scope="col">기준</th><th scope="col">통과 조건</th><th scope="col">자기 평가</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">3시간 안에 끝나는 범위인가</th><td data-label="통과 조건">처음부터 결말까지 이어지는 한 판을 정해진 시간 안에 만든다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>NPC 2명 · 맵 2개 · 퀘스트 1개로 줄이고 집 꾸미기는 뺌</td></tr>
+              <tr><th scope="row">꼭 넣을 기능이 되는가</th><td data-label="통과 조건">맵 2개 이동, NPC 2명 대화, 랜턴 퀘스트 1개</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>등대에 불이 켜지는 결말까지 플레이 가능</td></tr>
+              <tr><th scope="row">픽셀과 글자가 모두 또렷한가</th><td data-label="통과 조건">확대해도 픽셀이 뭉개지지 않고 한글 대사가 읽힌다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>320×192를 3배 확대, UI는 큰 화면에 따로 그림</td></tr>
+              <tr><th scope="row">몰입이 깨지지 않는가</th><td data-label="통과 조건">시스템 안내 문구가 화면에 없다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>쪽지 · 혼잣말 · 할 일로 대신함</td></tr>
+              <tr><th scope="row">어디서나 같은 속도인가</th><td data-label="통과 조건">탭을 옮겼다 돌아와도 순간이동하지 않는다</td><td data-label="자기 평가"><i class="mark mark--ok">충족</i>프레임 시간에 상한(<code>MAX_DT</code>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="pc__step" id="evidence">
+        <div class="pc__head"><b>05</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">EVIDENCE</h2>
+          <p>게임 폴더를 열어 두고 Claude Code가 코드를 직접 만들고 고치게 했습니다.</p>
+          <div class="ai">
+            <article class="ai__card">
+              <h3>Claude Code<small>Canvas 2D 게임 · 기획부터 배포 파일까지</small></h3>
+              <ul class="ai__fn">
+                <li>계획 먼저 받기 (코드 작성 금지)</li>
+                <li>단계별 구현 지시</li>
+                <li>이미지 첨부 (참고 게임 · 결과 화면)</li>
+                <li>파일 읽기 · 수정</li>
+                <li>내장 브라우저 실행 확인</li>
+                <li>콘솔 오류 확인</li>
+                <li>요청 기록 분석</li>
+              </ul>
+            </article>
+          </div>
+          <figure class="pc__code">
+            <figcaption>계획 요청 <span>실제 요청 · 요약</span></figcaption>
+<pre tabindex="0"><code>브라우저에서 하는 2D 생활형 미니 RPG
+「안개 항구의 심부름꾼」 프로토타입을 만들려고 해.
+
+<span class="k">지금은 코드를 작성하지 마.</span>
+어떤 기능부터 만들어야 할지 순서를 정해 주고,
+단계마다 <span class="k">다 됐는지 확인할 방법</span>도 같이 적어 줘.</code></pre>
+          </figure>
+        </div>
+      </section>
+
+      <section class="pc__step" id="knowledge">
+        <div class="pc__head"><b>06</b></div>
+        <div class="pc__body">
+          <h2 class="pc__title">KNOWLEDGE</h2>
+          <p>AI의 결과를 판단하고 고치기 위해 쓴 지식입니다.</p>
+          <ul class="stops">
+            <li><b>2색 픽셀 명암 규칙</b><span>빛이 막힌 그림자는 꽉 찬 면, 밝은 곳으로 넘어가는 부분은 점의 밀도로 표현</span></li>
+            <li><b>상태에 따라 바뀌는 대사</b><span>퀘스트 상태(받기 전 → 진행 중 → 랜턴 보유 → 완료)에 따라 대사 데이터를 나눠 관리</span></li>
+            <li><b>역할별로 나눈 구조</b><span>설정 · 맵 · 대사 · 충돌 · 업데이트 · 그리기를 파일로 분리해 고칠 곳을 한 군데로</span></li>
+          </ul>
+          <p class="tools"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Canvas 2D</span><span>Claude Code</span></p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="dt__foot">
+      <a class="btn btn--fill" href="../process.html#projects">← 프로세스 목록으로</a>
+      <a class="dt__next" href="malmoi.html"><span>NEXT PROCESS →</span><b>말모이</b></a>
+    </footer>
+  </main>
+  <script src="../js/halftone.js?v=21"></script>
+  <script src="../js/motion.js?v=1"></script>
+</body>
+</html>

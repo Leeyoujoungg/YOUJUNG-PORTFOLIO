@@ -12,6 +12,9 @@
 .loop span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.65; }
 .who { display: inline-block; margin-right: 4px; padding: 3px 10px; border-radius: 99px; background: var(--main); font: 700 12px/1.4 var(--ko); }
 .who--ai { background: var(--ink); color: #fff; }
+/* 카드 아래 : 이 단계에서 AI가 한 일 */
+.loop small { display: block; margin-top: 12px; padding-top: 10px; background: var(--dot-line); background-position: 0 0; font: 500 13px/1.6 var(--ko); }
+.loop small i { margin-right: 6px; padding: 1px 7px; border-radius: 99px; background: var(--ink); color: #fff; font: 700 10.5px/1.5 var(--en); font-style: normal; letter-spacing: .04em; }
 
 /* 이름 + 설명 줄 */
 .stops { margin-top: 18px; }
@@ -28,9 +31,43 @@
 .mark--ok { border-color: var(--main); background: var(--main); }
 
 
-.dt .btn[href$="malmoi.html"] { margin-top: 30px; }
+.pc__body > .btn { margin-top: 30px; }
 .tools { display: flex; flex-wrap: wrap; gap: 6px; }
+/* 메인 PROCESS 안 : 다루는 도구 태그 */
+.prc__tools { margin-top: clamp(24px, 2.6vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.prc__tools h4 { margin: 0; display: flex; align-items: baseline; gap: 10px; font: 900 14px/1 var(--en); letter-spacing: .04em; }
+.prc__tools h4 small { font: 600 12px/1 var(--ko); letter-spacing: 0; color: #4d4d4d; }
+.prc__tools .tools { margin: 0; }
 .tools span { padding: 5px 12px; border: 1.5px solid var(--main); border-radius: 99px; font: 700 13px/1.3 var(--en); }
+
+/* ----- 프로젝트별 프로세스 페이지 ----- */
+/* 쓴 AI 도구 : 도구 이름 + 어디에 + 쓴 기능 칩 */
+.ai { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.ai__card { padding: 20px 20px 22px; border-radius: 18px; box-shadow: inset 0 0 0 2px var(--main); word-break: keep-all; }
+.ai__card h3 { margin: 0; font: 900 clamp(20px, 1.8vw, 24px)/1.25 var(--en); letter-spacing: -.03em; }
+.ai__card h3 small { display: block; margin-top: 6px; font: 600 13px/1.5 var(--ko); letter-spacing: -.01em; color: var(--soft); }
+.ai__card > p { margin-top: 10px; font: 400 14px/1.7 var(--ko); }
+.ai__fn { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
+.ai__fn li { padding: 4px 11px; border-radius: 99px; background: var(--main); font: 600 12.5px/1.4 var(--ko); }
+.ai__fn--line li { background: none; box-shadow: inset 0 0 0 1.5px var(--main); }
+
+/* 단계별 표 : 단계 칸을 조금 넓게 */
+.stages tbody th, .stages thead th:first-child { width: 92px; }
+.rounds--tools tbody th, .rounds--tools thead th:first-child { width: 150px; }
+.rounds--tools thead th:last-child { width: 30%; }
+.rounds--tools .ai__fn { margin-top: 0; }
+.stages td small { display: block; margin-top: 6px; font: 600 12px/1.5 var(--ko); color: var(--soft); }
+
+/* 프로젝트별 프로세스 목록 (process.html) */
+.pjp { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 1000px) { .pjp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .pjp { grid-template-columns: 1fr; } }
+.pjp a { display: flex; flex-direction: column; gap: 6px; min-height: 100%; padding: 18px 20px 20px; border-radius: 18px; box-shadow: inset 0 0 0 2px var(--main); text-decoration: none; word-break: keep-all; transition: background .2s; }
+.pjp a:hover, .pjp a:focus-visible { background: var(--main); }
+.pjp small { font: 700 11px var(--en); letter-spacing: .14em; }
+.pjp b { font: 900 22px/1.25 var(--en); letter-spacing: -.03em; }
+.pjp span { font: 400 14px/1.65 var(--ko); }
+.pjp i { margin-top: auto; padding-top: 8px; font: 700 12.5px/1.4 var(--ko); font-style: normal; }
 
 @media (max-width: 1000px) { .loop { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) {
