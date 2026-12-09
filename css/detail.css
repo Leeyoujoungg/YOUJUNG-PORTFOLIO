@@ -85,7 +85,7 @@ body.detail {
 .pc__step:first-child { border-top: 0; padding-top: 0; background: none; }
 .dt__sec.pc__step { padding: 0; border-top: 0; background: none; }
 .pc__head { position: sticky; top: 96px; align-self: start; }
-.pc__head b { display: block; color: var(--main); font: 900 clamp(26px, 2.8vw, 40px)/1.15 var(--en); letter-spacing: -.04em; }
+.pc__head b { display: table; margin-bottom: 6px; padding: .06em .2em; background: var(--main); color: var(--ink); font: 900 clamp(26px, 2.8vw, 40px)/1.15 var(--en); letter-spacing: -.04em; }
 .pc__body { min-width: 0; }
 .pc__body h3, .pc__title { font: 900 clamp(26px, 2.8vw, 40px)/1.15 var(--en); letter-spacing: -.04em; word-break: keep-all; }
 .pc__body > p { margin-top: 14px; font: 400 clamp(15px, 1.3vw, 17px)/1.85 var(--ko); word-break: keep-all; }
