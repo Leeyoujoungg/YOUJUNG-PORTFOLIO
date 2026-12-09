@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../../css/dot.css?v=98">
-  <link rel="stylesheet" href="../../css/detail.css?v=8">
+  <link rel="stylesheet" href="../../css/detail.css?v=11">
   <link rel="stylesheet" href="../../css/motion.css?v=3">
 </head>
 <body class="scrolled detail">
@@ -64,6 +64,51 @@
         <li class="pc__step">
           <div class="pc__head"><b>02</b></div>
           <div class="pc__body">
+            <h3>PLAN</h3>
+            <p>코드를 쓰기 전에 구현 순서와 단계별 완료 기준부터 정하고, 3시간 안에 처음부터 결말까지 한 판이 이어지도록 범위를 줄였습니다.</p>
+            <table class="pc__research">
+              <caption>범위 정하기</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col">AI 계획안</th><th scope="col">최종 결정</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">NPC</th><td data-label="AI 계획안">여러 명의 NPC</td><td data-label="최종 결정">대화용 어부 · 퀘스트용 등대지기 2명</td></tr>
+                <tr><th scope="row">콘텐츠</th><td data-label="AI 계획안">집 꾸미기 포함</td><td data-label="최종 결정">제외하고 랜턴 퀘스트 1개에 집중</td></tr>
+                <tr><th scope="row">맵</th><td data-label="AI 계획안">맵 이동 없음</td><td data-label="최종 결정">숙소 → 부둣가 2개, 맵 이동 추가</td></tr>
+                <tr><th scope="row">주인공</th><td data-label="AI 계획안">기록관</td><td data-label="최종 결정">잡일을 맡는 심부름꾼, 등대지기에게 일을 받는 이유</td></tr>
+              </tbody>
+            </table>
+            <ol class="pc__refs">
+              <li><h4>숙소</h4><p>쪽지를 읽고 가방을 챙겨야 문밖으로 나갈 수 있음</p></li>
+              <li><h4>부둣가</h4><p>어부와 대화하고, 등대지기에게 잃어버린 랜턴을 찾아 달라는 일을 받음</p></li>
+              <li><h4>결말</h4><p>랜턴을 찾아 돌려주면 등대에 불이 켜짐</p></li>
+            </ol>
+            <div class="pc__pair pc__pair--fit pc__pair--pixel">
+              <figure><img src="../../assets/docks/lodging.png" alt="숙소 방 안, 심부름꾼이 옷장 옆 가방 앞에 서 있고 '가방 챙기기' 안내가 뜬 화면" loading="lazy" width="960" height="576"><figcaption><b>숙소</b> 가방을 챙겨야 밖으로 나갈 수 있음</figcaption></figure>
+              <figure><img src="../../assets/docks/dock.png" alt="부둣가, 숙소 문 앞에서 어부와 마주 선 심부름꾼, 할 일 '부둣가에서 일거리 찾기'" loading="lazy" width="960" height="576"><figcaption><b>부둣가</b> 카메라가 따라 움직이는 두 화면 너비의 맵</figcaption></figure>
+              <figure><img src="../../assets/docks/dialogue.png" alt="어부 강씨의 초상화 대화창: '안개가 이렇게 짙으면 오늘은 배를 못 띄우겠구먼. 자네가 새로 온 심부름꾼인가?'" loading="lazy" width="960" height="576"><figcaption><b>대화</b> 표정이 바뀌는 초상화 대화창</figcaption></figure>
+              <figure><img src="../../assets/docks/ending.png" alt="결말, 등대에 불이 켜져 빛줄기가 안개를 비추고 할 일에 '완료! 등대에 불이 켜졌다'" loading="lazy" width="960" height="576"><figcaption><b>결말</b> 랜턴을 돌려주면 등대에 불이 켜짐</figcaption></figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="pc__step">
+          <div class="pc__head"><b>03</b></div>
+          <div class="pc__body">
+            <h3>DESIGN RULES</h3>
+            <p>그림 자료를 따로 만들기보다, 화면 전체에 같은 규칙이 적용되도록 기준을 먼저 정하고 직접 플레이하며 맞춰 갔습니다.</p>
+            <ol class="pc__refs">
+              <li><h4>두 가지 색</h4><p>어두운 올리브와 밝은 하늘색만 사용. 처음엔 화면 전체가 어둡게 깔려, 그림자가 지는 곳만 어두운 색으로 바꿈</p></li>
+              <li><h4>명암 규칙</h4><p>빛이 막힌 그림자는 꽉 찬 면, 밝은 곳으로 넘어가는 부분만 점의 밀도로 표현</p></li>
+              <li><h4>측면 시점</h4><p>위에서 내려다보면 사람 모양이 보이지 않아, 옆에서 보는 2D로 바꿔 걷기 · 점프가 잘 읽히게 함</p></li>
+              <li><h4>해상도</h4><p>320×192로 그린 화면을 3배 확대해 픽셀은 또렷하게, 대사와 UI는 큰 화면에 따로 그려 한글이 읽히게 함</p></li>
+            </ol>
+            <figure class="pc__fig pc__fig--pixel"><img src="../../assets/docks/note.png" alt="처음에 펼쳐지는 심부름꾼의 메모: A D 좌우로 걷기, Space 점프, E 말 걸기 · 조사하기 · 문 열기 · 줍기, H 이 쪽지 다시 꺼내 보기, 지금 할 일 가방 챙기기" loading="lazy" width="960" height="576"><figcaption>조작법은 안내창 대신 심부름꾼의 메모로. 픽셀 화면 위에 글자는 큰 해상도로 따로 그려 또렷하게</figcaption></figure>
+            <a class="btn" href="../process/docks.html#case">결정 과정 자세히 보기 →</a>
+          </div>
+        </li>
+
+        <li class="pc__step">
+          <div class="pc__head"><b>04</b></div>
+          <div class="pc__body">
             <h3>FEATURES</h3>
             <ol class="pc__refs">
               <li><h4>측면 시점 이동</h4><p>좌우 이동과 점프, 중력, 상자 같은 장애물 위에 올라서는 충돌 판정</p></li>
@@ -75,7 +120,7 @@
         </li>
 
         <li class="pc__step">
-          <div class="pc__head"><b>03</b></div>
+          <div class="pc__head"><b>05</b></div>
           <div class="pc__body">
             <h3>DEV</h3>
             <p>모듈 대신 일반 스크립트를 순서대로 불러와, 파일을 더블클릭해도 바로 실행되도록 만들었습니다. 매 프레임 "입력 → 업데이트 → 그리기"를 반복하는 게임 루프를 직접 구현했습니다.</p>
@@ -83,7 +128,7 @@
         </li>
 
         <li class="pc__step">
-          <div class="pc__head"><b>04</b></div>
+          <div class="pc__head"><b>06</b></div>
           <div class="pc__body">
             <h3>TROUBLE SHOOTING</h3>
 

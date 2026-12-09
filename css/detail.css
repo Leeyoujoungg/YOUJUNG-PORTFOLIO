@@ -141,6 +141,13 @@ body.detail {
 .pc__pair figcaption b { margin-right: 6px; color: var(--ink); font-weight: 700; }
 .pc__wide { padding: clamp(12px, 2vw, 28px); background: var(--dot-frame); }
 .pc__wide img { width: 100%; height: auto; }
+/* 픽셀 스프라이트: 원본 크기 이상으로 늘리지 않고, 늘어날 땐 픽셀 그대로 */
+.pc__fig--pixel img { width: auto; max-width: 100%; image-rendering: pixelated; }
+/* 작은 원본 시안: 늘리지 않고 원본 크기까지만, 비율 그대로(잘라내지 않음) */
+.pc__fig--fit img { width: auto; max-width: 100%; }
+.pc__pair--fit { align-items: start; }
+.pc__pair--fit img { aspect-ratio: auto; object-fit: contain; width: auto; max-width: 100%; }
+.pc__pair--pixel img { width: 100%; image-rendering: pixelated; }
 
 /* 주차별 개발 */
 .pc__weeks { margin-top: 20px; }
